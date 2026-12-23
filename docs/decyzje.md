@@ -2,3 +2,4 @@
 
 - **2026-12-23 · Wymowa:** erazmiańska (η = długie „e”, υ = „ü”).
 - **2026-12-23 · Kopia postępu:** po każdej sesji commit i `git push` na GitHub, żeby nic nie przepadło.
+- **2026-12-23 · Wygląd:** szkic trzech ekranów (Dziś, Czytaj, Postęp) przyjęty, styl lekcji „dobry i na początek, i na środek”. Szkic: https://claude.ai/artifact/DWWAVjWwGf7CFjKQn4EWMv
