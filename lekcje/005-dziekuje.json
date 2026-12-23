@@ -1,0 +1,234 @@
+{
+  "id": "005-dziekuje",
+  "zapowiedz": "Dziś odpowiedź na twoje pytanie: jak Jezus mówi „dziękuję”.",
+  "werset": {
+    "r": 11,
+    "w": 41,
+    "od": 14,
+    "do": 19
+  },
+  "kroki": [
+    {
+      "typ": "pytanie",
+      "id": "p1",
+      "rodzaj": "przypomnij",
+      "slowo": "zoe",
+      "pytanie": "Powiedz po grecku „życie” i „światło”, z rodzajnikami.",
+      "odpowiedz": "ἡ ζωή, τὸ φῶς",
+      "dlaczego": "Ta (ἡ) i to (τό)."
+    },
+    {
+      "typ": "pytanie",
+      "id": "p2",
+      "rodzaj": "przypomnij",
+      "slowo": "anthropos",
+      "greka": "ἄνθρωπος",
+      "pytanie": "Przeczytaj i przetłumacz.",
+      "odpowiedz": "AN-thrō-pos: człowiek",
+      "dlaczego": "Jak w „antropologia”."
+    },
+    {
+      "typ": "pytanie",
+      "id": "p3",
+      "rodzaj": "wybor",
+      "pytanie": "Które „o” jest długie?",
+      "opcje": [
+        "ο",
+        "ω"
+      ],
+      "dobra": 2,
+      "dlaczego": "ω, omega, jest długa. ο jest krótkie."
+    },
+    {
+      "typ": "pytanie",
+      "id": "p4",
+      "rodzaj": "przypomnij",
+      "slowo": "kyrios",
+      "pytanie": "Jak zawołać „Panie!”?",
+      "odpowiedz": "Κύριε",
+      "dlaczego": "Wołacz od κύριος."
+    },
+    {
+      "typ": "werset",
+      "tekst": "Grób Łazarza. Kamień odsunięty, Jezus podnosi oczy i mówi:",
+      "nowe": [
+        14,
+        15
+      ]
+    },
+    {
+      "typ": "litera",
+      "mala": "ευ",
+      "duza": "ΕΥ",
+      "nazwa": "epsilon i ypsilon",
+      "dzwiek": "razem „eu”, jak w „Europa”",
+      "przyklad": "εὐθύς",
+      "przykladWymowa": "eu-THÜS (znaczy „zaraz”)"
+    },
+    {
+      "typ": "litera",
+      "mala": "οι",
+      "duza": "ΟΙ",
+      "nazwa": "omikron i jota",
+      "dzwiek": "razem „oj”",
+      "przyklad": "σοι",
+      "przykladWymowa": "soj (znaczy „tobie”)"
+    },
+    {
+      "typ": "pytanie",
+      "id": "p5",
+      "rodzaj": "wybor",
+      "greka": "σοι",
+      "pytanie": "Jak przeczytasz to słowo?",
+      "opcje": [
+        "so-i",
+        "soj",
+        "si"
+      ],
+      "dobra": 2,
+      "dlaczego": "οι to jeden dźwięk: „oj”."
+    },
+    {
+      "typ": "slowo",
+      "slowo": "pater"
+    },
+    {
+      "typ": "tekst",
+      "rodzaj": "gramatyka",
+      "tytul": "Ojcze!",
+      "tekst": "Pamiętasz κύριε, „Panie!”? Tu też jest wołacz:\n\nπατήρ (pa-TĒR): ojciec\nπάτερ (PA-ter): Ojcze!",
+      "greka": "πατήρ   πάτερ"
+    },
+    {
+      "typ": "pytanie",
+      "id": "p6",
+      "rodzaj": "zaznacz",
+      "slowo": "pater",
+      "pytanie": "Dotknij słowa „Ojcze!”.",
+      "dobre": [
+        14
+      ],
+      "dlaczego": "Πάτερ: krótkie ε i akcent na początku."
+    },
+    {
+      "typ": "slowo",
+      "slowo": "charis"
+    },
+    {
+      "typ": "pytanie",
+      "id": "p7",
+      "rodzaj": "przypomnij",
+      "slowo": "charis",
+      "greka": "χάρις",
+      "pytanie": "Co znaczy? Pomyśl o charyzmacie.",
+      "odpowiedz": "łaska",
+      "dlaczego": "Charyzmat to dar łaski."
+    },
+    {
+      "typ": "pytanie",
+      "id": "p8",
+      "rodzaj": "przypomnij",
+      "greka": "εὐχαριστῶ",
+      "pytanie": "Teraz długie słowo. Czytaj sylabami, bez pośpiechu.",
+      "odpowiedz": "eu-cha-ri-STŌ",
+      "dlaczego": "ευ: „eu”, χ: „ch”, ω: długie „o”."
+    },
+    {
+      "typ": "slowo",
+      "slowo": "eucharisteo"
+    },
+    {
+      "typ": "pytanie",
+      "id": "p9",
+      "rodzaj": "wybor",
+      "slowo": "eucharisteo",
+      "greka": "εὐχαριστῶ",
+      "pytanie": "Jakie słowo siedzi w środku εὐχαριστῶ?",
+      "opcje": [
+        "χάρις, łaska",
+        "Χριστός, namaszczony",
+        "ἀρχή, początek"
+      ],
+      "dobra": 1,
+      "dlaczego": "εὐ + χαρισ: dobrze i łaska. Do Χριστός jest tylko podobne."
+    },
+    {
+      "typ": "tekst",
+      "rodzaj": "gramatyka",
+      "tytul": "Ja",
+      "tekst": "Końcówka -ω znaczy „ja to robię”, jak hiszpańskie -o w hablo.\n\nλέγω: mówię\nεὐχαριστῶ: dziękuję\n\nOsobne „ja” nie jest potrzebne, tak samo jak po polsku.",
+      "greka": "λέγω   εὐχαριστῶ"
+    },
+    {
+      "typ": "pytanie",
+      "id": "p10",
+      "rodzaj": "wybor",
+      "greka": "λέγω",
+      "pytanie": "Kto mówi λέγω?",
+      "opcje": [
+        "ja",
+        "ty",
+        "on"
+      ],
+      "dobra": 1,
+      "dlaczego": "-ω to „ja”: mówię."
+    },
+    {
+      "typ": "tekst",
+      "rodzaj": "ciekawostka",
+      "tytul": "Eucharystia",
+      "tekst": "Nazwa sakramentu to właśnie to słowo: dziękczynienie składane Bogu. U Jana Jezus dziękuje także nad chlebami, zanim nakarmi tłum: εὐχαριστήσας, „podziękowawszy” (J 6,11).",
+      "greka": "εὐχαριστήσας",
+      "zrodlo": "Katechizm Kościoła Katolickiego 1328; J 6,11"
+    },
+    {
+      "typ": "pytanie",
+      "id": "p11",
+      "rodzaj": "przypomnij",
+      "slowo": "eucharisteo",
+      "pytanie": "Co dosłownie znaczy „Eucharystia”?",
+      "odpowiedz": "dziękczynienie",
+      "dlaczego": "Od εὐχαριστῶ: dziękuję."
+    },
+    {
+      "typ": "tekst",
+      "rodzaj": "gramatyka",
+      "tytul": "Reszta zdania",
+      "tekst": "ὅτι (HO-ti): że\nἤκουσάς (Ē-ku-sas): usłyszałeś, wysłuchałeś\nμου: mnie (znasz jako „mój”)\n\nDrugi akcent w ἤκουσάς jest od μου, jak w κύριός μου.",
+      "greka": "ὅτι ἤκουσάς μου"
+    },
+    {
+      "typ": "pytanie",
+      "id": "p12",
+      "rodzaj": "zaznacz",
+      "pytanie": "Dotknij słowa „wysłuchałeś”.",
+      "dobre": [
+        18
+      ],
+      "dlaczego": "ἤκουσάς, przedostatnie słowo."
+    },
+    {
+      "typ": "werset",
+      "tekst": "Przeczytaj na głos: PA-ter, eu-cha-ri-STŌ soj HO-ti Ē-ku-sas mu.",
+      "nowe": [
+        14,
+        15
+      ]
+    },
+    {
+      "typ": "pytanie",
+      "id": "p13",
+      "rodzaj": "przypomnij",
+      "slowo": "eucharisteo",
+      "greka": "Πάτερ εὐχαριστῶ σοι ὅτι ἤκουσάς μου",
+      "pytanie": "Co mówi Jezus?",
+      "odpowiedz": "Ojcze, dziękuję Ci, że mnie wysłuchałeś",
+      "dlaczego": "Πάτερ: Ojcze. εὐχαριστῶ σοι: dziękuję Ci. ὅτι: że."
+    },
+    {
+      "typ": "werset",
+      "tekst": "Jeszcze raz na głos, bez pomocy.",
+      "nowe": []
+    }
+  ]
+}

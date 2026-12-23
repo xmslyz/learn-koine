@@ -1,0 +1,34 @@
+{
+  "id": "pater",
+  "lemat": "πατήρ",
+  "naglowek": "ὁ πατήρ",
+  "wymowa": "ho pa-TĒR",
+  "znaczenie": "ojciec, Ojciec",
+  "budowa": [
+    {
+      "czesc": "πατήρ",
+      "opis": "ojciec"
+    },
+    {
+      "czesc": "πάτερ",
+      "opis": "Ojcze! (gdy się zwracasz)"
+    }
+  ],
+  "pochodzenie": "Bardzo stare słowo, wspólne wielu językom: łacińskie pater i hiszpańskie padre to jego krewni, nie potomkowie.",
+  "zrodlo": "Zorell 1911, s. 437; Wiktionary, hasła „πατήρ” i „padre”",
+  "rodzina": [],
+  "potomkowie": [
+    {
+      "jezyk": "krewny łaciński",
+      "slowo": "pater"
+    },
+    {
+      "jezyk": "krewny hiszpański",
+      "slowo": "padre"
+    }
+  ],
+  "miejsce": {
+    "r": 11,
+    "w": 41
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "zoe",
+  "lemat": "ζωή",
+  "naglowek": "ἡ ζωή",
+  "wymowa": "hē dzō-Ē",
+  "znaczenie": "życie",
+  "budowa": [
+    {
+      "czesc": "ζω",
+      "opis": "rdzeń: żyć"
+    },
+    {
+      "czesc": "ή",
+      "opis": "końcówka rzeczownika, jak w ἀρχή"
+    }
+  ],
+  "pochodzenie": "Od czasownika ζάω: żyję.",
+  "zrodlo": "Zorell 1911, s. 239",
+  "rodzina": [],
+  "potomkowie": [
+    {
+      "jezyk": "imię",
+      "slowo": "Zoe"
+    }
+  ],
+  "miejsce": {
+    "r": 1,
+    "w": 4
+  },
+  "spozaJana": [
+    {
+      "slowo": "ζάω",
+      "zrodlo": "Zorell 1911, s. 239"
+    }
+  ]
+}

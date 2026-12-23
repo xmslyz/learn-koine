@@ -1,0 +1,228 @@
+{
+  "id": "003-pan-moj",
+  "zapowiedz": "Dziś zrozumiesz „Kyrie eleison” słowo po słowie.",
+  "werset": {
+    "r": 20,
+    "w": 28,
+    "od": 6,
+    "do": 12
+  },
+  "kroki": [
+    {
+      "typ": "pytanie",
+      "id": "p1",
+      "rodzaj": "przypomnij",
+      "greka": "καί",
+      "pytanie": "Przeczytaj i powiedz, co znaczy.",
+      "odpowiedz": "kaj, czyli „i”",
+      "dlaczego": "αι czytamy „aj”."
+    },
+    {
+      "typ": "pytanie",
+      "id": "p2",
+      "rodzaj": "przypomnij",
+      "slowo": "theos",
+      "greka": "θεός",
+      "pytanie": "Co znaczy? Jaka to litera na początku?",
+      "odpowiedz": "Bóg. Pierwsza litera to theta, „th”",
+      "dlaczego": "Rdzeń jak w „teologia”."
+    },
+    {
+      "typ": "pytanie",
+      "id": "p3",
+      "rodzaj": "wybor",
+      "slowo": "theos",
+      "greka": "τὸν θεόν",
+      "pytanie": "Kto czy kogo?",
+      "opcje": [
+        "kto? (Bóg)",
+        "kogo? (Boga)"
+      ],
+      "dobra": 2,
+      "dlaczego": "Końcówka -ν i rodzajnik τόν: kogo."
+    },
+    {
+      "typ": "werset",
+      "tekst": "Tomasz widzi Zmartwychwstałego. To jest jego odpowiedź. Znasz już trzy słowa.",
+      "nowe": [
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "typ": "litera",
+      "mala": "υ",
+      "duza": "Υ",
+      "nazwa": "ypsilon",
+      "dzwiek": "„ü”, jak w niemieckim „über”: usta na „u”, a mówisz „i”",
+      "przyklad": "σύ",
+      "przykladWymowa": "sü (znaczy „ty”)"
+    },
+    {
+      "typ": "litera",
+      "mala": "σ",
+      "duza": "Σ",
+      "nazwa": "sigma",
+      "dzwiek": "„s”. Na końcu słowa pisze się ς, wszędzie indziej σ",
+      "przyklad": "σύ",
+      "przykladWymowa": "sü"
+    },
+    {
+      "typ": "pytanie",
+      "id": "p4",
+      "rodzaj": "wybor",
+      "greka": "Ἰησοῦς",
+      "pytanie": "Dlaczego w tym słowie są dwa różne „s”?",
+      "opcje": [
+        "σ w środku, ς na końcu",
+        "σ jest twarde, ς miękkie",
+        "to błąd w druku"
+      ],
+      "dobra": 1,
+      "dlaczego": "To ta sama litera. Kształt zależy tylko od miejsca w słowie."
+    },
+    {
+      "typ": "litera",
+      "mala": "ου",
+      "duza": "ΟΥ",
+      "nazwa": "omikron i ypsilon",
+      "dzwiek": "razem jedno „u”",
+      "przyklad": "οὐ",
+      "przykladWymowa": "u (znaczy „nie”)"
+    },
+    {
+      "typ": "pytanie",
+      "id": "p5",
+      "rodzaj": "przypomnij",
+      "greka": "μου",
+      "pytanie": "Przeczytaj na głos.",
+      "odpowiedz": "mu",
+      "dlaczego": "μ to „m”, ου to „u”."
+    },
+    {
+      "typ": "tekst",
+      "rodzaj": "gramatyka",
+      "tytul": "Mój",
+      "tekst": "μου znaczy „mój”, dosłownie „mnie”. Stoi po słowie, do którego należy: Pan mój, jak w polskiej modlitwie.",
+      "greka": "μου"
+    },
+    {
+      "typ": "slowo",
+      "slowo": "kyrios"
+    },
+    {
+      "typ": "pytanie",
+      "id": "p6",
+      "rodzaj": "przypomnij",
+      "slowo": "kyrios",
+      "greka": "κύριος",
+      "pytanie": "Rozłóż słowo: co niesie rdzeń κυρ?",
+      "odpowiedz": "władzę. κύριος to ten, kto ją ma: pan",
+      "dlaczego": "Od κῦρος: władza."
+    },
+    {
+      "typ": "pytanie",
+      "id": "p7",
+      "rodzaj": "zaznacz",
+      "slowo": "kyrios",
+      "pytanie": "Dotknij słowa „Pan”.",
+      "dobre": [
+        7
+      ],
+      "dlaczego": "κύριός. Pierwsze litery: κ, υ, ρ."
+    },
+    {
+      "typ": "tekst",
+      "rodzaj": "gramatyka",
+      "tytul": "Dwa akcenty naraz?",
+      "tekst": "W wersecie jest κύριός, z dwoma akcentami. Krótkie μου opiera się na poprzednim słowie i dorzuca mu drugi akcent. Czytaj zwyczajnie: KÜ-ri-os mu.",
+      "greka": "κύριός μου"
+    },
+    {
+      "typ": "tekst",
+      "rodzaj": "gramatyka",
+      "tytul": "Gdy kogoś wołasz",
+      "tekst": "Po polsku: „Pan”, ale „Panie!”. To jest wołacz. Greka robi to samo:\n\nκύριος: Pan\nκύριε: Panie!",
+      "greka": "κύριος   κύριε"
+    },
+    {
+      "typ": "pytanie",
+      "id": "p8",
+      "rodzaj": "wybor",
+      "slowo": "kyrios",
+      "pytanie": "Jak zawołasz „Panie!”?",
+      "opcje": [
+        "κύριος",
+        "κύριε",
+        "κύριον"
+      ],
+      "dobra": 2,
+      "dlaczego": "Wołacz: -ος zmienia się w -ε, tak jak „Pan” w „Panie”."
+    },
+    {
+      "typ": "slowo",
+      "slowo": "christos"
+    },
+    {
+      "typ": "pytanie",
+      "id": "p9",
+      "rodzaj": "przypomnij",
+      "slowo": "christos",
+      "greka": "Χριστός",
+      "pytanie": "Co znaczy dosłownie to słowo?",
+      "odpowiedz": "namaszczony",
+      "dlaczego": "Od χρίω: namaszczam."
+    },
+    {
+      "typ": "tekst",
+      "rodzaj": "ciekawostka",
+      "tytul": "Grecki ślad w łacińskiej Mszy",
+      "tekst": "ἐλέησον znaczy „zmiłuj się”. Rzym przejął to wołanie około V wieku i zostawił je po grecku. Dodał też własne: Χριστὲ ἐλέησον.",
+      "greka": "Κύριε ἐλέησον",
+      "zrodlo": "Catholic Encyclopedia, hasło „Kyrie Eleison”"
+    },
+    {
+      "typ": "pytanie",
+      "id": "p10",
+      "rodzaj": "przypomnij",
+      "slowo": "kyrios",
+      "greka": "Κύριε ἐλέησον",
+      "pytanie": "Przeczytaj na głos i przetłumacz.",
+      "odpowiedz": "KÜ-ri-e e-LE-ē-son: Panie, zmiłuj się",
+      "dlaczego": "Κύριε to wołacz: Panie!"
+    },
+    {
+      "typ": "werset",
+      "tekst": "Przeczytaj na głos: ho KÜ-ri-os mu kaj ho the-OS mu.",
+      "nowe": [
+        7,
+        11
+      ]
+    },
+    {
+      "typ": "pytanie",
+      "id": "p11",
+      "rodzaj": "przypomnij",
+      "greka": "Ὁ κύριός μου καὶ ὁ θεός μου",
+      "pytanie": "Co mówi Tomasz?",
+      "odpowiedz": "Pan mój i Bóg mój",
+      "dlaczego": "κύριος: Pan. θεός: Bóg. μου: mój."
+    },
+    {
+      "typ": "werset",
+      "tekst": "Jeszcze raz, jak modlitwę. Bez pomocy.",
+      "nowe": []
+    }
+  ],
+  "spozaJana": [
+    {
+      "slowo": "ἐλέησον",
+      "zrodlo": "Mt 20,30 (SBLGNT)"
+    },
+    {
+      "slowo": "Χριστέ",
+      "zrodlo": "Catholic Encyclopedia, hasło „Kyrie Eleison”"
+    }
+  ]
+}

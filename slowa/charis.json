@@ -1,0 +1,39 @@
+{
+  "id": "charis",
+  "lemat": "χάρις",
+  "naglowek": "ἡ χάρις",
+  "wymowa": "hē CHA-ris",
+  "znaczenie": "łaska",
+  "budowa": [
+    {
+      "czesc": "χαρ",
+      "opis": "rdzeń: życzliwość, radość"
+    },
+    {
+      "czesc": "ις",
+      "opis": "końcówka rzeczownika"
+    }
+  ],
+  "pochodzenie": "Z tego samego rdzenia co χαίρω: raduję się.",
+  "zrodlo": "Zorell 1911, s. 617; Wiktionary, hasła „χάρις” i „charisma”",
+  "rodzina": [
+    {
+      "slowo": "εὐχαριστέω",
+      "znaczenie": "dziękuję"
+    }
+  ],
+  "potomkowie": [
+    {
+      "jezyk": "polski",
+      "slowo": "charyzmat"
+    },
+    {
+      "jezyk": "hiszpański",
+      "slowo": "carisma"
+    }
+  ],
+  "miejsce": {
+    "r": 1,
+    "w": 17
+  }
+}

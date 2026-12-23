@@ -2,8 +2,8 @@
  "wersja": 1,
  "lekcje": [
   {
-   "id": "000-przyklad",
-   "zapowiedz": "Dziś poznasz słowo, z którego jest „monarchia”.",
+   "id": "001-na-poczatku",
+   "zapowiedz": "Dziś przeczytasz po grecku pierwsze pięć słów Ewangelii Jana.",
    "werset": {
     "r": 1,
     "w": 1,
@@ -12,11 +12,119 @@
    },
    "kroki": [
     {
+     "typ": "pytanie",
+     "id": "p1",
+     "rodzaj": "przypomnij",
+     "greka": "ἀμήν",
+     "pytanie": "To słowo już znasz. Przeczytaj je na głos.",
+     "odpowiedz": "a-MĒN",
+     "dlaczego": "η to długie „e”, ν to „n”."
+    },
+    {
+     "typ": "pytanie",
+     "id": "p2",
+     "rodzaj": "przypomnij",
+     "greka": "λόγος",
+     "pytanie": "A to? Przeczytaj na głos.",
+     "odpowiedz": "LO-gos",
+     "dlaczego": "γ to „g”, a ς to „s” na końcu słowa."
+    },
+    {
+     "typ": "tekst",
+     "rodzaj": "gramatyka",
+     "tytul": "Jak zapisuję wymowę",
+     "tekst": "Sylaba z akcentem jest dużymi literami: LO-gos. Kreska nad samogłoską znaczy: długo. Dlatego ē to długie „e”, a zwykłe e jest krótkie."
+    },
+    {
+     "typ": "tekst",
+     "rodzaj": "ciekawostka",
+     "tytul": "Amen dwa razy",
+     "tekst": "To słowo hebrajskie. Jego rdzeń mówi o czymś mocnym i pewnym. U Jana Jezus nigdy nie mówi go raz, zawsze dwa razy: „Amen, amen, mówię wam”.",
+     "greka": "ἀμὴν ἀμὴν",
+     "zrodlo": "Zorell 1911, s. 34; policzone w tekście Jana: 25 miejsc, w każdym podwójnie"
+    },
+    {
+     "typ": "pytanie",
+     "id": "p3",
+     "rodzaj": "wybor",
+     "pytanie": "Co niesie rdzeń słowa „amen”?",
+     "opcje": [
+      "pewność",
+      "prośbę",
+      "koniec"
+     ],
+     "dobra": 1,
+     "dlaczego": "Rdzeń hebrajski oznacza coś mocnego, pewnego. Kończymy nim modlitwę, ale „koniec” to nie jego znaczenie."
+    },
+    {
      "typ": "werset",
-     "tekst": "Pierwsze zdanie Ewangelii Jana. Nowe słowo jest podkreślone.",
-     "nowe": [
-      2
-     ]
+     "tekst": "Dzisiejszy werset. Poszukaj w nim słowa, które już znasz.",
+     "nowe": []
+    },
+    {
+     "typ": "pytanie",
+     "id": "p4",
+     "rodzaj": "zaznacz",
+     "slowo": "logos",
+     "pytanie": "Dotknij słowa, które już umiesz przeczytać.",
+     "dobre": [
+      5
+     ],
+     "dlaczego": "To λόγος, ostatnie z pięciu."
+    },
+    {
+     "typ": "litera",
+     "mala": "ε",
+     "duza": "Ε",
+     "nazwa": "epsilon",
+     "dzwiek": "krótkie „e”",
+     "przyklad": "ἐν",
+     "przykladWymowa": "en (znaczy „w” albo „na”)"
+    },
+    {
+     "typ": "pytanie",
+     "id": "p5",
+     "rodzaj": "wybor",
+     "pytanie": "Która litera to krótkie „e”?",
+     "opcje": [
+      "η",
+      "ε",
+      "α"
+     ],
+     "dobra": 2,
+     "dlaczego": "ε jest krótkie. η to długie „e”, jak w ἀμήν."
+    },
+    {
+     "typ": "litera",
+     "mala": "ρ",
+     "duza": "Ρ",
+     "nazwa": "ro",
+     "dzwiek": "„r”. Wygląda jak polskie p, ale to pułapka",
+     "przyklad": "γάρ",
+     "przykladWymowa": "gar (znaczy „bo”)"
+    },
+    {
+     "typ": "litera",
+     "mala": "χ",
+     "duza": "Χ",
+     "nazwa": "chi",
+     "dzwiek": "„ch”. Wygląda jak x, ale to też pułapka",
+     "przyklad": "ἀρχή",
+     "przykladWymowa": "ar-CHĒ"
+    },
+    {
+     "typ": "pytanie",
+     "id": "p6",
+     "rodzaj": "wybor",
+     "greka": "ἀρχή",
+     "pytanie": "Jak przeczytasz to słowo?",
+     "opcje": [
+      "apxe",
+      "ar-CHĒ",
+      "ar-KSĒ"
+     ],
+     "dobra": 2,
+     "dlaczego": "ρ to „r”, χ to „ch”, η to długie „e”."
     },
     {
      "typ": "slowo",
@@ -24,54 +132,1662 @@
     },
     {
      "typ": "pytanie",
+     "id": "p7",
+     "rodzaj": "przypomnij",
+     "slowo": "arche",
+     "greka": "ἀρχή",
+     "pytanie": "Co znaczy to słowo? Pomyśl o archeologii.",
+     "odpowiedz": "początek",
+     "dlaczego": "Archeologia zajmuje się tym, co było na początku."
+    },
+    {
+     "typ": "tekst",
+     "rodzaj": "gramatyka",
+     "tytul": "Kreseczka pod literą",
+     "tekst": "W wersecie zobaczysz ἀρχῇ, z małą kreseczką pod η. To dawne „i”. Nie czytamy go: dalej mówisz ar-CHĒ.",
+     "greka": "ἀρχῇ"
+    },
+    {
+     "typ": "tekst",
+     "rodzaj": "gramatyka",
+     "tytul": "Haczyk nad samogłoską",
+     "tekst": "Greckie słowo, które zaczyna się samogłoską, ma nad nią haczyk.\n\nOtwarty w lewo (ἐν): nic nie słychać, czytasz „en”.\nOtwarty w prawo (ὁ): na początku słychać „h”, czytasz „ho”.",
+     "greka": "ἐν   ὁ"
+    },
+    {
+     "typ": "pytanie",
+     "id": "p8",
+     "rodzaj": "wybor",
+     "greka": "ὁ",
+     "pytanie": "Jak przeczytasz to jedno słówko?",
+     "opcje": [
+      "o",
+      "ho",
+      "os"
+     ],
+     "dobra": 2,
+     "dlaczego": "Haczyk otwarty w prawo to „h”. Razem: ho."
+    },
+    {
+     "typ": "slowo",
+     "slowo": "logos"
+    },
+    {
+     "typ": "tekst",
+     "rodzaj": "gramatyka",
+     "tytul": "Dwa małe słówka",
+     "tekst": "ἦν (czytaj: ēn) znaczy „był, była, było”.\n\nὁ (ho) to rodzajnik, jak hiszpańskie „el”. Polski go nie ma, więc w tłumaczeniu znika.",
+     "greka": "ἦν   ὁ"
+    },
+    {
+     "typ": "pytanie",
+     "id": "p9",
+     "rodzaj": "zaznacz",
+     "pytanie": "Dotknij słowa, które znaczy „było”.",
+     "dobre": [
+      3
+     ],
+     "dlaczego": "To ἦν, trzecie słowo."
+    },
+    {
+     "typ": "werset",
+     "tekst": "Przeczytaj na głos: en ar-CHĒ ēn ho LO-gos.",
+     "nowe": [
+      2,
+      5
+     ]
+    },
+    {
+     "typ": "pytanie",
+     "id": "p10",
+     "rodzaj": "przypomnij",
+     "greka": "Ἐν ἀρχῇ ἦν ὁ λόγος",
+     "pytanie": "Co znaczy całe zdanie?",
+     "odpowiedz": "Na początku było Słowo",
+     "dlaczego": "ἐν ἀρχῇ: na początku. ἦν: było. ὁ λόγος: Słowo."
+    },
+    {
+     "typ": "pytanie",
+     "id": "p11",
+     "rodzaj": "wybor",
+     "slowo": "logos",
+     "greka": "ὁ λόγος",
+     "pytanie": "Kogo Jan nazywa tutaj „ὁ λόγος”? Podpowiedź: w J 1,14 to „Słowo stało się ciałem”.",
+     "opcje": [
+      "Pismo Święte",
+      "Syna Bożego",
+      "rozum ludzki"
+     ],
+     "dobra": 2,
+     "dlaczego": "Ciałem stał się Syn Boży, Jezus Chrystus. Słowo jest tu Osobą."
+    },
+    {
+     "typ": "werset",
+     "tekst": "Jeszcze raz na głos, bez pomocy. Pięć słów i wszystkie rozumiesz.",
+     "nowe": []
+    }
+   ]
+  },
+  {
+   "id": "002-u-boga",
+   "zapowiedz": "Dziś pięć nowych liter i słowo, z którego jest „teologia”.",
+   "werset": {
+    "r": 1,
+    "w": 1,
+    "od": 6,
+    "do": 12
+   },
+   "kroki": [
+    {
+     "typ": "pytanie",
      "id": "p1",
      "rodzaj": "przypomnij",
      "slowo": "arche",
      "greka": "Ἐν ἀρχῇ",
-     "pytanie": "Co znaczą te dwa słowa?",
-     "odpowiedz": "Na początku",
-     "dlaczego": "ἀρχή to początek, a ἐν znaczy „w” albo „na”."
+     "pytanie": "Przeczytaj i powiedz, co znaczy.",
+     "odpowiedz": "en ar-CHĒ: na początku",
+     "dlaczego": "ἐν: w, na. ἀρχή: początek. Kreseczki pod η nie czytamy."
     },
     {
      "typ": "pytanie",
      "id": "p2",
-     "rodzaj": "zaznacz",
-     "slowo": "arche",
-     "pytanie": "Dotknij słowa, z którego jest „monarchia”.",
-     "dobre": [
-      2
-     ],
-     "dlaczego": "Szukaj rdzenia ἀρχ."
+     "rodzaj": "przypomnij",
+     "slowo": "logos",
+     "pytanie": "Jak jest po grecku „Słowo”? Powiedz na głos, z rodzajnikiem.",
+     "odpowiedz": "ὁ λόγος, ho LO-gos",
+     "dlaczego": "Rdzeń λογ, jak w „logika”."
     },
     {
      "typ": "pytanie",
      "id": "p3",
      "rodzaj": "wybor",
-     "slowo": "arche",
-     "greka": "ἀρχή",
-     "pytanie": "Które polskie słowo ma ten sam rdzeń?",
+     "pytanie": "Która litera to „r”?",
      "opcje": [
-      "archeologia",
-      "arka",
-      "harfa"
+      "ρ",
+      "π",
+      "χ"
      ],
      "dobra": 1,
-     "dlaczego": "Archeologia zajmuje się tym, co było na początku: ἀρχ."
+     "dlaczego": "ρ to „r”. χ to „ch”. Literę π poznasz za chwilę."
     },
     {
      "typ": "werset",
-     "tekst": "Jeszcze raz, bez pomocy.",
+     "tekst": "Dalszy ciąg pierwszego zdania Jana. Trzy słowa już znasz.",
+     "nowe": [
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "typ": "litera",
+     "mala": "κ",
+     "duza": "Κ",
+     "nazwa": "kappa",
+     "dzwiek": "„k”",
+     "przyklad": "ἐκ",
+     "przykladWymowa": "ek (znaczy „z”)"
+    },
+    {
+     "typ": "litera",
+     "mala": "τ",
+     "duza": "Τ",
+     "nazwa": "tau",
+     "dzwiek": "„t”",
+     "przyklad": "τότε",
+     "przykladWymowa": "TO-te (znaczy „wtedy”)"
+    },
+    {
+     "typ": "litera",
+     "mala": "ι",
+     "duza": "Ι",
+     "nazwa": "jota",
+     "dzwiek": "„i”. Bez kropki. Po innej samogłosce brzmi jak „j”",
+     "przyklad": "τί",
+     "przykladWymowa": "ti (znaczy „co?”)"
+    },
+    {
+     "typ": "pytanie",
+     "id": "p4",
+     "rodzaj": "przypomnij",
+     "greka": "καί",
+     "pytanie": "Przeczytaj na głos. α i ι razem czytaj jak „aj”.",
+     "odpowiedz": "kaj",
+     "dlaczego": "κ to „k”, αι to „aj”."
+    },
+    {
+     "typ": "tekst",
+     "rodzaj": "gramatyka",
+     "tytul": "Najczęstszy spójnik",
+     "tekst": "καί znaczy „i”. U Jana jest ponad 800 razy, więc właśnie zyskałeś spory kawałek Ewangelii.",
+     "greka": "καί"
+    },
+    {
+     "typ": "pytanie",
+     "id": "p5",
+     "rodzaj": "zaznacz",
+     "pytanie": "Dotknij słowa „i”.",
+     "dobre": [
+      6
+     ],
+     "dlaczego": "To καὶ, pierwsze słowo tego fragmentu."
+    },
+    {
+     "typ": "litera",
+     "mala": "π",
+     "duza": "Π",
+     "nazwa": "pi",
+     "dzwiek": "„p”. Znasz ją z matematyki",
+     "przyklad": "πρός",
+     "przykladWymowa": "pros (znaczy „ku, przy, u”)"
+    },
+    {
+     "typ": "litera",
+     "mala": "θ",
+     "duza": "Θ",
+     "nazwa": "theta",
+     "dzwiek": "„th”: „t” z lekkim chuchnięciem",
+     "przyklad": "θεός",
+     "przykladWymowa": "the-OS"
+    },
+    {
+     "typ": "pytanie",
+     "id": "p6",
+     "rodzaj": "wybor",
+     "greka": "πρός",
+     "pytanie": "Jak przeczytasz to słowo?",
+     "opcje": [
+      "pros",
+      "ros",
+      "pron"
+     ],
+     "dobra": 1,
+     "dlaczego": "π to „p”, ρ to „r”, ς to „s” na końcu."
+    },
+    {
+     "typ": "slowo",
+     "slowo": "theos"
+    },
+    {
+     "typ": "pytanie",
+     "id": "p7",
+     "rodzaj": "wybor",
+     "slowo": "theos",
+     "greka": "θεός",
+     "pytanie": "Które polskie słowo ma ten rdzeń?",
+     "opcje": [
+      "teoria",
+      "teologia",
+      "telefon"
+     ],
+     "dobra": 2,
+     "dlaczego": "Teologia: θεός i λόγος, mowa o Bogu. Teoria i telefon tylko podobnie się zaczynają."
+    },
+    {
+     "typ": "tekst",
+     "rodzaj": "ciekawostka",
+     "tytul": "Jan zaczyna jak Księga Rodzaju",
+     "tekst": "Grecka Biblia, którą czytali pierwsi chrześcijanie, zaczyna się tak: ἐν ἀρχῇ ἐποίησεν ὁ θεός, „na początku stworzył Bóg” (czytaj: e-POJ-ē-sen, „stworzył”). Jan otwiera Ewangelię tymi samymi dwoma słowami.",
+     "greka": "ἐν ἀρχῇ ἐποίησεν ὁ θεός",
+     "zrodlo": "Rdz 1,1 w Septuagincie; Zorell 1911, s. 76"
+    },
+    {
+     "typ": "pytanie",
+     "id": "p8",
+     "rodzaj": "przypomnij",
+     "slowo": "arche",
+     "pytanie": "Które dwa słowa są wspólne dla Rdz 1,1 i J 1,1?",
+     "odpowiedz": "ἐν ἀρχῇ, na początku",
+     "dlaczego": "Oba teksty zaczynają się od „na początku”."
+    },
+    {
+     "typ": "tekst",
+     "rodzaj": "gramatyka",
+     "tytul": "Końcówka mówi, kto jest kim",
+     "tekst": "Po polsku: Bóg stworzył, ale: widzę Boga. Zmienia się koniec słowa. To jest przypadek.\n\nὁ θεός: Bóg (mianownik, kto?)\nτὸν θεόν: Boga (biernik, kogo?)\n\nNa razie wystarczy: -ς to „kto”, -ν to „kogo”.",
+     "greka": "ὁ θεός   τὸν θεόν"
+    },
+    {
+     "typ": "pytanie",
+     "id": "p9",
+     "rodzaj": "wybor",
+     "pytanie": "Która forma odpowiada na pytanie „kogo?”",
+     "opcje": [
+      "ὁ θεός",
+      "τὸν θεόν"
+     ],
+     "dobra": 2,
+     "dlaczego": "Końcówka -ν: biernik. Zmienia się też rodzajnik, z ὁ na τόν."
+    },
+    {
+     "typ": "tekst",
+     "rodzaj": "gramatyka",
+     "tytul": "Znaczki nad literami",
+     "tekst": "Oprócz haczyków zobaczysz kreski ´ ` i daszek ῀. To akcenty. Dla ciebie znaczą to samo: tę sylabę mów mocniej.\n\nDlatego πρός i πρὸς to to samo słowo.",
+     "greka": "πρός   πρὸς"
+    },
+    {
+     "typ": "tekst",
+     "rodzaj": "gramatyka",
+     "tytul": "πρός: ku, przy, u",
+     "tekst": "Po πρός stoi tutaj „kogo?”, czyli τὸν θεόν. Podstawowy obraz to kierunek: ku komuś. Wulgata tłumaczy apud Deum, a po polsku mówimy „u Boga”.",
+     "greka": "πρὸς τὸν θεόν"
+    },
+    {
+     "typ": "werset",
+     "tekst": "Przeczytaj na głos: kaj ho LO-gos ēn pros ton the-ON.",
+     "nowe": [
+      6,
+      10,
+      12
+     ]
+    },
+    {
+     "typ": "pytanie",
+     "id": "p10",
+     "rodzaj": "zaznacz",
+     "slowo": "theos",
+     "pytanie": "Dotknij słowa „Boga”.",
+     "dobre": [
+      12
+     ],
+     "dlaczego": "θεόν: rdzeń θε i końcówka -ν."
+    },
+    {
+     "typ": "pytanie",
+     "id": "p11",
+     "rodzaj": "przypomnij",
+     "greka": "καὶ ὁ λόγος ἦν πρὸς τὸν θεόν",
+     "pytanie": "Co znaczy to zdanie?",
+     "odpowiedz": "a Słowo było u Boga (dosłownie: i Słowo było u Boga)",
+     "dlaczego": "καί: i. ἦν: było. πρὸς τὸν θεόν: u Boga."
+    },
+    {
+     "typ": "werset",
+     "tekst": "Jeszcze raz na głos, bez pomocy.",
      "nowe": []
+    }
+   ]
+  },
+  {
+   "id": "003-pan-moj",
+   "zapowiedz": "Dziś zrozumiesz „Kyrie eleison” słowo po słowie.",
+   "werset": {
+    "r": 20,
+    "w": 28,
+    "od": 6,
+    "do": 12
+   },
+   "kroki": [
+    {
+     "typ": "pytanie",
+     "id": "p1",
+     "rodzaj": "przypomnij",
+     "greka": "καί",
+     "pytanie": "Przeczytaj i powiedz, co znaczy.",
+     "odpowiedz": "kaj, czyli „i”",
+     "dlaczego": "αι czytamy „aj”."
+    },
+    {
+     "typ": "pytanie",
+     "id": "p2",
+     "rodzaj": "przypomnij",
+     "slowo": "theos",
+     "greka": "θεός",
+     "pytanie": "Co znaczy? Jaka to litera na początku?",
+     "odpowiedz": "Bóg. Pierwsza litera to theta, „th”",
+     "dlaczego": "Rdzeń jak w „teologia”."
+    },
+    {
+     "typ": "pytanie",
+     "id": "p3",
+     "rodzaj": "wybor",
+     "slowo": "theos",
+     "greka": "τὸν θεόν",
+     "pytanie": "Kto czy kogo?",
+     "opcje": [
+      "kto? (Bóg)",
+      "kogo? (Boga)"
+     ],
+     "dobra": 2,
+     "dlaczego": "Końcówka -ν i rodzajnik τόν: kogo."
+    },
+    {
+     "typ": "werset",
+     "tekst": "Tomasz widzi Zmartwychwstałego. To jest jego odpowiedź. Znasz już trzy słowa.",
+     "nowe": [
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "typ": "litera",
+     "mala": "υ",
+     "duza": "Υ",
+     "nazwa": "ypsilon",
+     "dzwiek": "„ü”, jak w niemieckim „über”: usta na „u”, a mówisz „i”",
+     "przyklad": "σύ",
+     "przykladWymowa": "sü (znaczy „ty”)"
+    },
+    {
+     "typ": "litera",
+     "mala": "σ",
+     "duza": "Σ",
+     "nazwa": "sigma",
+     "dzwiek": "„s”. Na końcu słowa pisze się ς, wszędzie indziej σ",
+     "przyklad": "σύ",
+     "przykladWymowa": "sü"
+    },
+    {
+     "typ": "pytanie",
+     "id": "p4",
+     "rodzaj": "wybor",
+     "greka": "Ἰησοῦς",
+     "pytanie": "Dlaczego w tym słowie są dwa różne „s”?",
+     "opcje": [
+      "σ w środku, ς na końcu",
+      "σ jest twarde, ς miękkie",
+      "to błąd w druku"
+     ],
+     "dobra": 1,
+     "dlaczego": "To ta sama litera. Kształt zależy tylko od miejsca w słowie."
+    },
+    {
+     "typ": "litera",
+     "mala": "ου",
+     "duza": "ΟΥ",
+     "nazwa": "omikron i ypsilon",
+     "dzwiek": "razem jedno „u”",
+     "przyklad": "οὐ",
+     "przykladWymowa": "u (znaczy „nie”)"
+    },
+    {
+     "typ": "pytanie",
+     "id": "p5",
+     "rodzaj": "przypomnij",
+     "greka": "μου",
+     "pytanie": "Przeczytaj na głos.",
+     "odpowiedz": "mu",
+     "dlaczego": "μ to „m”, ου to „u”."
+    },
+    {
+     "typ": "tekst",
+     "rodzaj": "gramatyka",
+     "tytul": "Mój",
+     "tekst": "μου znaczy „mój”, dosłownie „mnie”. Stoi po słowie, do którego należy: Pan mój, jak w polskiej modlitwie.",
+     "greka": "μου"
+    },
+    {
+     "typ": "slowo",
+     "slowo": "kyrios"
+    },
+    {
+     "typ": "pytanie",
+     "id": "p6",
+     "rodzaj": "przypomnij",
+     "slowo": "kyrios",
+     "greka": "κύριος",
+     "pytanie": "Rozłóż słowo: co niesie rdzeń κυρ?",
+     "odpowiedz": "władzę. κύριος to ten, kto ją ma: pan",
+     "dlaczego": "Od κῦρος: władza."
+    },
+    {
+     "typ": "pytanie",
+     "id": "p7",
+     "rodzaj": "zaznacz",
+     "slowo": "kyrios",
+     "pytanie": "Dotknij słowa „Pan”.",
+     "dobre": [
+      7
+     ],
+     "dlaczego": "κύριός. Pierwsze litery: κ, υ, ρ."
+    },
+    {
+     "typ": "tekst",
+     "rodzaj": "gramatyka",
+     "tytul": "Dwa akcenty naraz?",
+     "tekst": "W wersecie jest κύριός, z dwoma akcentami. Krótkie μου opiera się na poprzednim słowie i dorzuca mu drugi akcent. Czytaj zwyczajnie: KÜ-ri-os mu.",
+     "greka": "κύριός μου"
+    },
+    {
+     "typ": "tekst",
+     "rodzaj": "gramatyka",
+     "tytul": "Gdy kogoś wołasz",
+     "tekst": "Po polsku: „Pan”, ale „Panie!”. To jest wołacz. Greka robi to samo:\n\nκύριος: Pan\nκύριε: Panie!",
+     "greka": "κύριος   κύριε"
+    },
+    {
+     "typ": "pytanie",
+     "id": "p8",
+     "rodzaj": "wybor",
+     "slowo": "kyrios",
+     "pytanie": "Jak zawołasz „Panie!”?",
+     "opcje": [
+      "κύριος",
+      "κύριε",
+      "κύριον"
+     ],
+     "dobra": 2,
+     "dlaczego": "Wołacz: -ος zmienia się w -ε, tak jak „Pan” w „Panie”."
+    },
+    {
+     "typ": "slowo",
+     "slowo": "christos"
+    },
+    {
+     "typ": "pytanie",
+     "id": "p9",
+     "rodzaj": "przypomnij",
+     "slowo": "christos",
+     "greka": "Χριστός",
+     "pytanie": "Co znaczy dosłownie to słowo?",
+     "odpowiedz": "namaszczony",
+     "dlaczego": "Od χρίω: namaszczam."
+    },
+    {
+     "typ": "tekst",
+     "rodzaj": "ciekawostka",
+     "tytul": "Grecki ślad w łacińskiej Mszy",
+     "tekst": "ἐλέησον znaczy „zmiłuj się”. Rzym przejął to wołanie około V wieku i zostawił je po grecku. Dodał też własne: Χριστὲ ἐλέησον.",
+     "greka": "Κύριε ἐλέησον",
+     "zrodlo": "Catholic Encyclopedia, hasło „Kyrie Eleison”"
+    },
+    {
+     "typ": "pytanie",
+     "id": "p10",
+     "rodzaj": "przypomnij",
+     "slowo": "kyrios",
+     "greka": "Κύριε ἐλέησον",
+     "pytanie": "Przeczytaj na głos i przetłumacz.",
+     "odpowiedz": "KÜ-ri-e e-LE-ē-son: Panie, zmiłuj się",
+     "dlaczego": "Κύριε to wołacz: Panie!"
+    },
+    {
+     "typ": "werset",
+     "tekst": "Przeczytaj na głos: ho KÜ-ri-os mu kaj ho the-OS mu.",
+     "nowe": [
+      7,
+      11
+     ]
+    },
+    {
+     "typ": "pytanie",
+     "id": "p11",
+     "rodzaj": "przypomnij",
+     "greka": "Ὁ κύριός μου καὶ ὁ θεός μου",
+     "pytanie": "Co mówi Tomasz?",
+     "odpowiedz": "Pan mój i Bóg mój",
+     "dlaczego": "κύριος: Pan. θεός: Bóg. μου: mój."
+    },
+    {
+     "typ": "werset",
+     "tekst": "Jeszcze raz, jak modlitwę. Bez pomocy.",
+     "nowe": []
+    }
+   ],
+   "spozaJana": [
+    {
+     "slowo": "ἐλέησον",
+     "zrodlo": "Mt 20,30 (SBLGNT)"
+    },
+    {
+     "slowo": "Χριστέ",
+     "zrodlo": "Catholic Encyclopedia, hasło „Kyrie Eleison”"
+    }
+   ]
+  },
+  {
+   "id": "004-zycie-i-swiatlo",
+   "zapowiedz": "Dziś poznasz słowo, z którego jest „fotografia”.",
+   "werset": {
+    "r": 1,
+    "w": 4,
+    "od": 1,
+    "do": 12
+   },
+   "kroki": [
+    {
+     "typ": "pytanie",
+     "id": "p1",
+     "rodzaj": "przypomnij",
+     "slowo": "kyrios",
+     "pytanie": "Powiedz po grecku: „Panie, zmiłuj się”.",
+     "odpowiedz": "Κύριε ἐλέησον",
+     "dlaczego": "Wołacz: κύριε."
+    },
+    {
+     "typ": "pytanie",
+     "id": "p2",
+     "rodzaj": "przypomnij",
+     "slowo": "logos",
+     "greka": "ὁ λόγος ἦν πρὸς τὸν θεόν",
+     "pytanie": "Przeczytaj i przetłumacz.",
+     "odpowiedz": "ho LO-gos ēn pros ton the-ON: Słowo było u Boga",
+     "dlaczego": "πρὸς τὸν θεόν: u Boga."
+    },
+    {
+     "typ": "pytanie",
+     "id": "p3",
+     "rodzaj": "wybor",
+     "greka": "μου",
+     "pytanie": "Jak czytasz ου?",
+     "opcje": [
+      "o-u",
+      "u",
+      "ü"
+     ],
+     "dobra": 2,
+     "dlaczego": "ου to zawsze jedno „u”. Samo υ to „ü”."
+    },
+    {
+     "typ": "werset",
+     "tekst": "Dzisiejszy werset. Poszukaj słów ἐν, ἦν i καί: znasz je.",
+     "nowe": []
+    },
+    {
+     "typ": "pytanie",
+     "id": "p4",
+     "rodzaj": "zaznacz",
+     "pytanie": "Dotknij słowa „było” (jest tu dwa razy, wystarczy jedno).",
+     "dobre": [
+      4,
+      8
+     ],
+     "dlaczego": "ἦν: był, była, było."
+    },
+    {
+     "typ": "litera",
+     "mala": "ω",
+     "duza": "Ω",
+     "nazwa": "omega",
+     "dzwiek": "długie „o” (samo ο jest krótkie)",
+     "przyklad": "ἐγώ",
+     "przykladWymowa": "e-GŌ (znaczy „ja”)"
+    },
+    {
+     "typ": "litera",
+     "mala": "ζ",
+     "duza": "Ζ",
+     "nazwa": "dzeta",
+     "dzwiek": "„dz”",
+     "przyklad": "ζωή",
+     "przykladWymowa": "dzō-Ē"
+    },
+    {
+     "typ": "pytanie",
+     "id": "p5",
+     "rodzaj": "przypomnij",
+     "greka": "ζωή",
+     "pytanie": "Przeczytaj na głos.",
+     "odpowiedz": "dzō-Ē",
+     "dlaczego": "ζ to „dz”, ω długie „o”, η długie „e”."
+    },
+    {
+     "typ": "slowo",
+     "slowo": "zoe"
+    },
+    {
+     "typ": "tekst",
+     "rodzaj": "ciekawostka",
+     "tytul": "Jak grecka Biblia nazywa Ewę",
+     "tekst": "W Rdz 3,20 Adam nadaje żonie imię Ζωή, „Życie”, „bo ona jest matką wszystkich żyjących”. Hebrajskie „Ewa” też łączy się tam z życiem.",
+     "greka": "Ζωή",
+     "zrodlo": "Rdz 3,20 w Septuagincie; Wiktionary, hasło „Ζωή”"
+    },
+    {
+     "typ": "pytanie",
+     "id": "p6",
+     "rodzaj": "przypomnij",
+     "slowo": "zoe",
+     "greka": "ζωή",
+     "pytanie": "Co znaczy imię Zoe?",
+     "odpowiedz": "życie",
+     "dlaczego": "ζωή: życie, od ζάω: żyję."
+    },
+    {
+     "typ": "litera",
+     "mala": "φ",
+     "duza": "Φ",
+     "nazwa": "fi",
+     "dzwiek": "„f”",
+     "przyklad": "φωνή",
+     "przykladWymowa": "fō-NĒ (znaczy „głos”)"
+    },
+    {
+     "typ": "slowo",
+     "slowo": "phos"
+    },
+    {
+     "typ": "pytanie",
+     "id": "p7",
+     "rodzaj": "wybor",
+     "slowo": "phos",
+     "greka": "φῶς",
+     "pytanie": "Fotografia to dosłownie…",
+     "opcje": [
+      "pisanie światłem",
+      "rysunek życia",
+      "szybki obraz"
+     ],
+     "dobra": 1,
+     "dlaczego": "φῶς, w innych formach φωτ-: światło. Druga część słowa to pisanie."
+    },
+    {
+     "typ": "tekst",
+     "rodzaj": "gramatyka",
+     "tytul": "Trzy rodzajniki",
+     "tekst": "Hiszpański ma el i la. Greka ma trzy, jak polskie ten, ta, to:\n\nὁ λόγος (ho): ten\nἡ ζωή (hē): ta\nτὸ φῶς (to): to\n\nUcz się słowa od razu z rodzajnikiem.",
+     "greka": "ὁ   ἡ   τό"
+    },
+    {
+     "typ": "pytanie",
+     "id": "p8",
+     "rodzaj": "wybor",
+     "slowo": "zoe",
+     "pytanie": "Który rodzajnik pasuje do ζωή?",
+     "opcje": [
+      "ὁ",
+      "ἡ",
+      "τό"
+     ],
+     "dobra": 2,
+     "dlaczego": "ζωή jest rodzaju żeńskiego, jak ἀρχή: ἡ ζωή."
+    },
+    {
+     "typ": "pytanie",
+     "id": "p9",
+     "rodzaj": "zaznacz",
+     "slowo": "phos",
+     "pytanie": "Dotknij rodzajnika przy słowie „światło”.",
+     "dobre": [
+      9
+     ],
+     "dlaczego": "τὸ φῶς: rodzaj nijaki, jak polskie „to światło”."
+    },
+    {
+     "typ": "slowo",
+     "slowo": "anthropos"
+    },
+    {
+     "typ": "tekst",
+     "rodzaj": "gramatyka",
+     "tytul": "Światło ludzi",
+     "tekst": "τῶν ἀνθρώπων (tōn an-THRŌ-pōn) znaczy „ludzi”. Czyje światło? Ludzi. To dopełniacz.\n\nKońcówka -ων mówi: czyj, i to wielu naraz.",
+     "greka": "τῶν ἀνθρώπων"
+    },
+    {
+     "typ": "pytanie",
+     "id": "p10",
+     "rodzaj": "przypomnij",
+     "slowo": "anthropos",
+     "greka": "τῶν ἀνθρώπων",
+     "pytanie": "Po czym poznasz tu „czyj?” w liczbie mnogiej?",
+     "odpowiedz": "po końcówce -ων",
+     "dlaczego": "I rodzajnik, i rzeczownik kończą się na -ων."
+    },
+    {
+     "typ": "tekst",
+     "rodzaj": "gramatyka",
+     "tytul": "W Nim",
+     "tekst": "αὐτῷ (au-TŌ) znaczy „nim”. αυ czytamy „au”, a kreseczki pod ω nie czytamy, tak jak w ἀρχῇ.",
+     "greka": "ἐν αὐτῷ"
+    },
+    {
+     "typ": "werset",
+     "tekst": "Przeczytaj na głos: en au-TŌ dzō-Ē ēn, kaj hē dzō-Ē ēn to FŌS tōn an-THRŌ-pōn.",
+     "nowe": [
+      3,
+      10,
+      12
+     ]
+    },
+    {
+     "typ": "pytanie",
+     "id": "p11",
+     "rodzaj": "przypomnij",
+     "greka": "ἐν αὐτῷ ζωὴ ἦν καὶ ἡ ζωὴ ἦν τὸ φῶς τῶν ἀνθρώπων",
+     "pytanie": "Co znaczy cały werset?",
+     "odpowiedz": "W Nim było życie, a życie było światłem ludzi",
+     "dlaczego": "ἐν αὐτῷ: w Nim. ζωή: życie. φῶς: światło. τῶν ἀνθρώπων: ludzi."
+    },
+    {
+     "typ": "tekst",
+     "rodzaj": "ciekawostka",
+     "tytul": "Hymn przy zapalaniu lamp",
+     "tekst": "Kościoły Wschodu śpiewają na nieszporach Φῶς ἱλαρόν (FŌS hi-la-RON), „Światło pogodne”. Już św. Bazyli w IV wieku pisał, że dziękczynienie przy zapalaniu lamp jest dawne, a jego autor nieznany.",
+     "greka": "Φῶς ἱλαρόν",
+     "zrodlo": "św. Bazyli, O Duchu Świętym 29,73; Wikipedia, „Phos Hilaron”"
+    },
+    {
+     "typ": "werset",
+     "tekst": "Jeszcze raz na głos, bez pomocy. Dwanaście słów.",
+     "nowe": []
+    }
+   ],
+   "spozaJana": [
+    {
+     "slowo": "ἐλέησον",
+     "zrodlo": "Mt 20,30 (SBLGNT)"
+    },
+    {
+     "slowo": "ἱλαρόν",
+     "zrodlo": "Wikipedia, „Phos Hilaron”"
+    }
+   ]
+  },
+  {
+   "id": "005-dziekuje",
+   "zapowiedz": "Dziś odpowiedź na twoje pytanie: jak Jezus mówi „dziękuję”.",
+   "werset": {
+    "r": 11,
+    "w": 41,
+    "od": 14,
+    "do": 19
+   },
+   "kroki": [
+    {
+     "typ": "pytanie",
+     "id": "p1",
+     "rodzaj": "przypomnij",
+     "slowo": "zoe",
+     "pytanie": "Powiedz po grecku „życie” i „światło”, z rodzajnikami.",
+     "odpowiedz": "ἡ ζωή, τὸ φῶς",
+     "dlaczego": "Ta (ἡ) i to (τό)."
+    },
+    {
+     "typ": "pytanie",
+     "id": "p2",
+     "rodzaj": "przypomnij",
+     "slowo": "anthropos",
+     "greka": "ἄνθρωπος",
+     "pytanie": "Przeczytaj i przetłumacz.",
+     "odpowiedz": "AN-thrō-pos: człowiek",
+     "dlaczego": "Jak w „antropologia”."
+    },
+    {
+     "typ": "pytanie",
+     "id": "p3",
+     "rodzaj": "wybor",
+     "pytanie": "Które „o” jest długie?",
+     "opcje": [
+      "ο",
+      "ω"
+     ],
+     "dobra": 2,
+     "dlaczego": "ω, omega, jest długa. ο jest krótkie."
+    },
+    {
+     "typ": "pytanie",
+     "id": "p4",
+     "rodzaj": "przypomnij",
+     "slowo": "kyrios",
+     "pytanie": "Jak zawołać „Panie!”?",
+     "odpowiedz": "Κύριε",
+     "dlaczego": "Wołacz od κύριος."
+    },
+    {
+     "typ": "werset",
+     "tekst": "Grób Łazarza. Kamień odsunięty, Jezus podnosi oczy i mówi:",
+     "nowe": [
+      14,
+      15
+     ]
+    },
+    {
+     "typ": "litera",
+     "mala": "ευ",
+     "duza": "ΕΥ",
+     "nazwa": "epsilon i ypsilon",
+     "dzwiek": "razem „eu”, jak w „Europa”",
+     "przyklad": "εὐθύς",
+     "przykladWymowa": "eu-THÜS (znaczy „zaraz”)"
+    },
+    {
+     "typ": "litera",
+     "mala": "οι",
+     "duza": "ΟΙ",
+     "nazwa": "omikron i jota",
+     "dzwiek": "razem „oj”",
+     "przyklad": "σοι",
+     "przykladWymowa": "soj (znaczy „tobie”)"
+    },
+    {
+     "typ": "pytanie",
+     "id": "p5",
+     "rodzaj": "wybor",
+     "greka": "σοι",
+     "pytanie": "Jak przeczytasz to słowo?",
+     "opcje": [
+      "so-i",
+      "soj",
+      "si"
+     ],
+     "dobra": 2,
+     "dlaczego": "οι to jeden dźwięk: „oj”."
+    },
+    {
+     "typ": "slowo",
+     "slowo": "pater"
+    },
+    {
+     "typ": "tekst",
+     "rodzaj": "gramatyka",
+     "tytul": "Ojcze!",
+     "tekst": "Pamiętasz κύριε, „Panie!”? Tu też jest wołacz:\n\nπατήρ (pa-TĒR): ojciec\nπάτερ (PA-ter): Ojcze!",
+     "greka": "πατήρ   πάτερ"
+    },
+    {
+     "typ": "pytanie",
+     "id": "p6",
+     "rodzaj": "zaznacz",
+     "slowo": "pater",
+     "pytanie": "Dotknij słowa „Ojcze!”.",
+     "dobre": [
+      14
+     ],
+     "dlaczego": "Πάτερ: krótkie ε i akcent na początku."
+    },
+    {
+     "typ": "slowo",
+     "slowo": "charis"
+    },
+    {
+     "typ": "pytanie",
+     "id": "p7",
+     "rodzaj": "przypomnij",
+     "slowo": "charis",
+     "greka": "χάρις",
+     "pytanie": "Co znaczy? Pomyśl o charyzmacie.",
+     "odpowiedz": "łaska",
+     "dlaczego": "Charyzmat to dar łaski."
+    },
+    {
+     "typ": "pytanie",
+     "id": "p8",
+     "rodzaj": "przypomnij",
+     "greka": "εὐχαριστῶ",
+     "pytanie": "Teraz długie słowo. Czytaj sylabami, bez pośpiechu.",
+     "odpowiedz": "eu-cha-ri-STŌ",
+     "dlaczego": "ευ: „eu”, χ: „ch”, ω: długie „o”."
+    },
+    {
+     "typ": "slowo",
+     "slowo": "eucharisteo"
+    },
+    {
+     "typ": "pytanie",
+     "id": "p9",
+     "rodzaj": "wybor",
+     "slowo": "eucharisteo",
+     "greka": "εὐχαριστῶ",
+     "pytanie": "Jakie słowo siedzi w środku εὐχαριστῶ?",
+     "opcje": [
+      "χάρις, łaska",
+      "Χριστός, namaszczony",
+      "ἀρχή, początek"
+     ],
+     "dobra": 1,
+     "dlaczego": "εὐ + χαρισ: dobrze i łaska. Do Χριστός jest tylko podobne."
+    },
+    {
+     "typ": "tekst",
+     "rodzaj": "gramatyka",
+     "tytul": "Ja",
+     "tekst": "Końcówka -ω znaczy „ja to robię”, jak hiszpańskie -o w hablo.\n\nλέγω: mówię\nεὐχαριστῶ: dziękuję\n\nOsobne „ja” nie jest potrzebne, tak samo jak po polsku.",
+     "greka": "λέγω   εὐχαριστῶ"
+    },
+    {
+     "typ": "pytanie",
+     "id": "p10",
+     "rodzaj": "wybor",
+     "greka": "λέγω",
+     "pytanie": "Kto mówi λέγω?",
+     "opcje": [
+      "ja",
+      "ty",
+      "on"
+     ],
+     "dobra": 1,
+     "dlaczego": "-ω to „ja”: mówię."
+    },
+    {
+     "typ": "tekst",
+     "rodzaj": "ciekawostka",
+     "tytul": "Eucharystia",
+     "tekst": "Nazwa sakramentu to właśnie to słowo: dziękczynienie składane Bogu. U Jana Jezus dziękuje także nad chlebami, zanim nakarmi tłum: εὐχαριστήσας, „podziękowawszy” (J 6,11).",
+     "greka": "εὐχαριστήσας",
+     "zrodlo": "Katechizm Kościoła Katolickiego 1328; J 6,11"
+    },
+    {
+     "typ": "pytanie",
+     "id": "p11",
+     "rodzaj": "przypomnij",
+     "slowo": "eucharisteo",
+     "pytanie": "Co dosłownie znaczy „Eucharystia”?",
+     "odpowiedz": "dziękczynienie",
+     "dlaczego": "Od εὐχαριστῶ: dziękuję."
+    },
+    {
+     "typ": "tekst",
+     "rodzaj": "gramatyka",
+     "tytul": "Reszta zdania",
+     "tekst": "ὅτι (HO-ti): że\nἤκουσάς (Ē-ku-sas): usłyszałeś, wysłuchałeś\nμου: mnie (znasz jako „mój”)\n\nDrugi akcent w ἤκουσάς jest od μου, jak w κύριός μου.",
+     "greka": "ὅτι ἤκουσάς μου"
+    },
+    {
+     "typ": "pytanie",
+     "id": "p12",
+     "rodzaj": "zaznacz",
+     "pytanie": "Dotknij słowa „wysłuchałeś”.",
+     "dobre": [
+      18
+     ],
+     "dlaczego": "ἤκουσάς, przedostatnie słowo."
+    },
+    {
+     "typ": "werset",
+     "tekst": "Przeczytaj na głos: PA-ter, eu-cha-ri-STŌ soj HO-ti Ē-ku-sas mu.",
+     "nowe": [
+      14,
+      15
+     ]
+    },
+    {
+     "typ": "pytanie",
+     "id": "p13",
+     "rodzaj": "przypomnij",
+     "slowo": "eucharisteo",
+     "greka": "Πάτερ εὐχαριστῶ σοι ὅτι ἤκουσάς μου",
+     "pytanie": "Co mówi Jezus?",
+     "odpowiedz": "Ojcze, dziękuję Ci, że mnie wysłuchałeś",
+     "dlaczego": "Πάτερ: Ojcze. εὐχαριστῶ σοι: dziękuję Ci. ὅτι: że."
+    },
+    {
+     "typ": "werset",
+     "tekst": "Jeszcze raz na głos, bez pomocy.",
+     "nowe": []
+    }
+   ]
+  },
+  {
+   "id": "006-napis-na-krzyzu",
+   "zapowiedz": "Dziś ostatnie cztery litery i napis z krzyża w oryginale.",
+   "werset": {
+    "r": 19,
+    "w": 19,
+    "od": 15,
+    "do": 21
+   },
+   "kroki": [
+    {
+     "typ": "pytanie",
+     "id": "p1",
+     "rodzaj": "przypomnij",
+     "slowo": "eucharisteo",
+     "pytanie": "Jak jest po grecku „dziękuję”?",
+     "odpowiedz": "εὐχαριστῶ, eu-cha-ri-STŌ",
+     "dlaczego": "εὐ i χάρις."
+    },
+    {
+     "typ": "pytanie",
+     "id": "p2",
+     "rodzaj": "przypomnij",
+     "slowo": "pater",
+     "greka": "Πάτερ",
+     "pytanie": "Przeczytaj i przetłumacz.",
+     "odpowiedz": "PA-ter: Ojcze!",
+     "dlaczego": "Wołacz od πατήρ."
+    },
+    {
+     "typ": "pytanie",
+     "id": "p3",
+     "rodzaj": "wybor",
+     "slowo": "anthropos",
+     "greka": "τῶν ἀνθρώπων",
+     "pytanie": "Co mówi końcówka -ων w τῶν ἀνθρώπων?",
+     "opcje": [
+      "kto?",
+      "czyj? (wielu)",
+      "do kogo?"
+     ],
+     "dobra": 2,
+     "dlaczego": "Światło ludzi: czyje? Dopełniacz liczby mnogiej."
+    },
+    {
+     "typ": "werset",
+     "tekst": "Napis, który Piłat kazał umieścić na krzyżu. Które słowo rozpoznajesz?",
+     "nowe": []
+    },
+    {
+     "typ": "slowo",
+     "slowo": "iesous"
+    },
+    {
+     "typ": "pytanie",
+     "id": "p4",
+     "rodzaj": "zaznacz",
+     "slowo": "iesous",
+     "pytanie": "Dotknij imienia Jezus.",
+     "dobre": [
+      15
+     ],
+     "dlaczego": "Ἰησοῦς: i-ē-SUS, trzy sylaby."
+    },
+    {
+     "typ": "litera",
+     "mala": "β",
+     "duza": "Β",
+     "nazwa": "beta",
+     "dzwiek": "„b”",
+     "przyklad": "βασιλεύς",
+     "przykladWymowa": "ba-si-LEUS"
+    },
+    {
+     "typ": "litera",
+     "mala": "δ",
+     "duza": "Δ",
+     "nazwa": "delta",
+     "dzwiek": "„d”",
+     "przyklad": "δέ",
+     "przykladWymowa": "de (znaczy „a, zaś”)"
+    },
+    {
+     "typ": "pytanie",
+     "id": "p5",
+     "rodzaj": "wybor",
+     "pytanie": "Która litera to „d”?",
+     "opcje": [
+      "β",
+      "δ",
+      "θ"
+     ],
+     "dobra": 2,
+     "dlaczego": "δ to „d”, β to „b”, θ to „th”."
+    },
+    {
+     "typ": "slowo",
+     "slowo": "basileus"
+    },
+    {
+     "typ": "pytanie",
+     "id": "p6",
+     "rodzaj": "przypomnij",
+     "slowo": "basileus",
+     "greka": "βασιλεύς",
+     "pytanie": "Co znaczy? Pomyśl, czym jest bazylika.",
+     "odpowiedz": "król",
+     "dlaczego": "Bazylika to dosłownie budowla królewska."
+    },
+    {
+     "typ": "tekst",
+     "rodzaj": "gramatyka",
+     "tytul": "Dwa słowa do przeczytania",
+     "tekst": "Ναζωραῖος (na-dzō-RAJ-os): Nazarejczyk\nἸουδαίων (i-u-DAJ-ōn): Żydów\n\nCzyj król? Żydów. Końcówka -ων, jak w „światło ludzi”.",
+     "greka": "Ναζωραῖος   τῶν Ἰουδαίων"
+    },
+    {
+     "typ": "pytanie",
+     "id": "p7",
+     "rodzaj": "zaznacz",
+     "pytanie": "Dotknij słowa, które odpowiada na pytanie „czyj król?”.",
+     "dobre": [
+      21
+     ],
+     "dlaczego": "Ἰουδαίων: końcówka -ων, czyj."
+    },
+    {
+     "typ": "litera",
+     "mala": "ξ",
+     "duza": "Ξ",
+     "nazwa": "ksi",
+     "dzwiek": "„ks”",
+     "przyklad": "δόξα",
+     "przykladWymowa": "DO-ksa (znaczy „chwała”)"
+    },
+    {
+     "typ": "pytanie",
+     "id": "p8",
+     "rodzaj": "wybor",
+     "greka": "δόξα",
+     "pytanie": "Jak nazywa się modlitwa „Chwała Ojcu…”? Użyj słowa δόξα.",
+     "opcje": [
+      "doksologia",
+      "ortografia",
+      "doktryna"
+     ],
+     "dobra": 1,
+     "dlaczego": "δόξα i λόγος: słowo chwały."
+    },
+    {
+     "typ": "litera",
+     "mala": "ψ",
+     "duza": "Ψ",
+     "nazwa": "psi",
+     "dzwiek": "„ps”",
+     "przyklad": "ψυχή",
+     "przykladWymowa": "psü-CHĒ (znaczy „dusza, życie”)"
+    },
+    {
+     "typ": "pytanie",
+     "id": "p9",
+     "rodzaj": "przypomnij",
+     "greka": "ψυχή",
+     "pytanie": "Przeczytaj. Jakie polskie słowo od tego pochodzi?",
+     "odpowiedz": "psü-CHĒ: psychologia, psychika",
+     "dlaczego": "ψ to „ps”, υ „ü”, χ „ch”."
+    },
+    {
+     "typ": "tekst",
+     "rodzaj": "gramatyka",
+     "tytul": "Masz cały alfabet",
+     "tekst": "To były ostatnie litery. Znasz już wszystkie 24. Oto cały alfabet po kolei.\n\nZostała jedna para, której jeszcze nie było: ει czytamy „ej”.",
+     "greka": "α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ σ τ υ φ χ ψ ω"
+    },
+    {
+     "typ": "werset",
+     "tekst": "Przeczytaj na głos: i-ē-SUS ho na-dzō-RAJ-os, ho ba-si-LEUS tōn i-u-DAJ-ōn.",
+     "nowe": [
+      15,
+      19
+     ]
+    },
+    {
+     "typ": "pytanie",
+     "id": "p10",
+     "rodzaj": "przypomnij",
+     "slowo": "basileus",
+     "greka": "Ἰησοῦς ὁ Ναζωραῖος ὁ βασιλεὺς τῶν Ἰουδαίων",
+     "pytanie": "Co znaczy napis?",
+     "odpowiedz": "Jezus Nazarejczyk, Król Żydów",
+     "dlaczego": "ὁ βασιλεύς: król. τῶν Ἰουδαίων: Żydów."
+    },
+    {
+     "typ": "tekst",
+     "rodzaj": "ciekawostka",
+     "tytul": "Trzy języki na krzyżu",
+     "tekst": "Jan zapisał, że napis był po hebrajsku, łacinie i grecku. Nasze INRI to pierwsze litery łacińskie: Iesus Nazarenus Rex Iudaeorum. Ty właśnie przeczytałeś wersję grecką.",
+     "zrodlo": "J 19,19-20; Wulgata"
+    },
+    {
+     "typ": "pytanie",
+     "id": "p11",
+     "rodzaj": "wybor",
+     "pytanie": "Z jakiego języka jest skrót INRI?",
+     "opcje": [
+      "z greckiego",
+      "z łaciny",
+      "z hebrajskiego"
+     ],
+     "dobra": 2,
+     "dlaczego": "R to rex, łaciński król. Po grecku byłoby β, od βασιλεύς."
+    },
+    {
+     "typ": "werset",
+     "tekst": "Jeszcze raz na głos, bez pomocy.",
+     "nowe": []
+    }
+   ],
+   "spozaJana": [
+    {
+     "slowo": "α",
+     "zrodlo": "alfabet grecki"
+    },
+    {
+     "slowo": "β",
+     "zrodlo": "alfabet grecki"
+    },
+    {
+     "slowo": "γ",
+     "zrodlo": "alfabet grecki"
+    },
+    {
+     "slowo": "δ",
+     "zrodlo": "alfabet grecki"
+    },
+    {
+     "slowo": "ε",
+     "zrodlo": "alfabet grecki"
+    },
+    {
+     "slowo": "ζ",
+     "zrodlo": "alfabet grecki"
+    },
+    {
+     "slowo": "η",
+     "zrodlo": "alfabet grecki"
+    },
+    {
+     "slowo": "θ",
+     "zrodlo": "alfabet grecki"
+    },
+    {
+     "slowo": "ι",
+     "zrodlo": "alfabet grecki"
+    },
+    {
+     "slowo": "κ",
+     "zrodlo": "alfabet grecki"
+    },
+    {
+     "slowo": "λ",
+     "zrodlo": "alfabet grecki"
+    },
+    {
+     "slowo": "μ",
+     "zrodlo": "alfabet grecki"
+    },
+    {
+     "slowo": "ν",
+     "zrodlo": "alfabet grecki"
+    },
+    {
+     "slowo": "ξ",
+     "zrodlo": "alfabet grecki"
+    },
+    {
+     "slowo": "ο",
+     "zrodlo": "alfabet grecki"
+    },
+    {
+     "slowo": "π",
+     "zrodlo": "alfabet grecki"
+    },
+    {
+     "slowo": "ρ",
+     "zrodlo": "alfabet grecki"
+    },
+    {
+     "slowo": "σ",
+     "zrodlo": "alfabet grecki"
+    },
+    {
+     "slowo": "τ",
+     "zrodlo": "alfabet grecki"
+    },
+    {
+     "slowo": "υ",
+     "zrodlo": "alfabet grecki"
+    },
+    {
+     "slowo": "φ",
+     "zrodlo": "alfabet grecki"
+    },
+    {
+     "slowo": "χ",
+     "zrodlo": "alfabet grecki"
+    },
+    {
+     "slowo": "ψ",
+     "zrodlo": "alfabet grecki"
+    },
+    {
+     "slowo": "ω",
+     "zrodlo": "alfabet grecki"
+    }
+   ]
+  },
+  {
+   "id": "007-caly-pierwszy-werset",
+   "zapowiedz": "Dziś nic nowego: sam przeczytasz cały pierwszy werset Jana.",
+   "werset": {
+    "r": 1,
+    "w": 1,
+    "od": 1,
+    "do": 17
+   },
+   "kroki": [
+    {
+     "typ": "tekst",
+     "rodzaj": "gramatyka",
+     "tytul": "Dzień bez nowych słów",
+     "tekst": "Dziś tylko zbierasz to, co już masz. Najpierw kilka liter i słów, potem cały werset J 1,1."
+    },
+    {
+     "typ": "pytanie",
+     "id": "p1",
+     "rodzaj": "wybor",
+     "greka": "ν",
+     "pytanie": "Jak czytasz ν?",
+     "opcje": [
+      "w",
+      "n",
+      "u"
+     ],
+     "dobra": 2,
+     "dlaczego": "ν wygląda jak v, ale to „n”: ἐν, ἦν."
+    },
+    {
+     "typ": "pytanie",
+     "id": "p2",
+     "rodzaj": "wybor",
+     "greka": "η",
+     "pytanie": "Jak czytasz η?",
+     "opcje": [
+      "n",
+      "h",
+      "długie „e”"
+     ],
+     "dobra": 3,
+     "dlaczego": "η wygląda jak n, ale to długie „e”: ζωή."
+    },
+    {
+     "typ": "pytanie",
+     "id": "p3",
+     "rodzaj": "wybor",
+     "greka": "ω",
+     "pytanie": "Jak czytasz ω?",
+     "opcje": [
+      "w",
+      "długie „o”",
+      "u"
+     ],
+     "dobra": 2,
+     "dlaczego": "ω wygląda jak w, ale to długie „o”: φῶς."
+    },
+    {
+     "typ": "pytanie",
+     "id": "p4",
+     "rodzaj": "wybor",
+     "greka": "ρ",
+     "pytanie": "Jak czytasz ρ?",
+     "opcje": [
+      "p",
+      "r",
+      "b"
+     ],
+     "dobra": 2,
+     "dlaczego": "ρ wygląda jak p, ale to „r”: πατήρ."
+    },
+    {
+     "typ": "pytanie",
+     "id": "p5",
+     "rodzaj": "przypomnij",
+     "slowo": "kyrios",
+     "greka": "κύριος",
+     "pytanie": "Przeczytaj i przetłumacz.",
+     "odpowiedz": "KÜ-ri-os: Pan",
+     "dlaczego": "Rdzeń: władza."
+    },
+    {
+     "typ": "pytanie",
+     "id": "p6",
+     "rodzaj": "przypomnij",
+     "slowo": "zoe",
+     "greka": "ζωή",
+     "pytanie": "Przeczytaj i przetłumacz.",
+     "odpowiedz": "dzō-Ē: życie",
+     "dlaczego": "Jak imię Zoe."
+    },
+    {
+     "typ": "pytanie",
+     "id": "p7",
+     "rodzaj": "przypomnij",
+     "slowo": "basileus",
+     "greka": "βασιλεύς",
+     "pytanie": "Przeczytaj i przetłumacz.",
+     "odpowiedz": "ba-si-LEUS: król",
+     "dlaczego": "Jak „bazylika”."
+    },
+    {
+     "typ": "pytanie",
+     "id": "p8",
+     "rodzaj": "przypomnij",
+     "slowo": "christos",
+     "greka": "Χριστός",
+     "pytanie": "Przeczytaj i przetłumacz.",
+     "odpowiedz": "chri-STOS: namaszczony, Chrystus",
+     "dlaczego": "Od „namaszczam”."
+    },
+    {
+     "typ": "pytanie",
+     "id": "p9",
+     "rodzaj": "przypomnij",
+     "slowo": "eucharisteo",
+     "pytanie": "Powiedz po grecku „dziękuję”.",
+     "odpowiedz": "εὐχαριστῶ",
+     "dlaczego": "εὐ i χάρις: dobrze i łaska."
+    },
+    {
+     "typ": "pytanie",
+     "id": "p10",
+     "rodzaj": "wybor",
+     "slowo": "charis",
+     "pytanie": "Które słowo znaczy „łaska”?",
+     "opcje": [
+      "χάρις",
+      "ἀρχή",
+      "φῶς"
+     ],
+     "dobra": 1,
+     "dlaczego": "χάρις, stąd charyzmat. ἀρχή to początek, φῶς to światło."
+    },
+    {
+     "typ": "werset",
+     "tekst": "Cały pierwszy werset Jana. Czytaj na głos, powoli. Nie szukaj jeszcze znaczenia.",
+     "nowe": []
+    },
+    {
+     "typ": "pytanie",
+     "id": "p11",
+     "rodzaj": "przypomnij",
+     "slowo": "arche",
+     "greka": "Ἐν ἀρχῇ ἦν ὁ λόγος",
+     "pytanie": "Pierwsza część. Co znaczy?",
+     "odpowiedz": "Na początku było Słowo",
+     "dlaczego": "ἐν ἀρχῇ: na początku."
+    },
+    {
+     "typ": "pytanie",
+     "id": "p12",
+     "rodzaj": "przypomnij",
+     "slowo": "theos",
+     "greka": "καὶ ὁ λόγος ἦν πρὸς τὸν θεόν",
+     "pytanie": "Druga część. Co znaczy?",
+     "odpowiedz": "a Słowo było u Boga",
+     "dlaczego": "πρὸς τὸν θεόν: u Boga."
+    },
+    {
+     "typ": "pytanie",
+     "id": "p13",
+     "rodzaj": "przypomnij",
+     "slowo": "theos",
+     "greka": "καὶ θεὸς ἦν ὁ λόγος",
+     "pytanie": "Trzecia część. Wszystkie słowa znasz. Co znaczy?",
+     "odpowiedz": "i Bogiem było Słowo",
+     "dlaczego": "θεός: Bóg. ἦν: było. ὁ λόγος: Słowo."
+    },
+    {
+     "typ": "tekst",
+     "rodzaj": "gramatyka",
+     "tytul": "Skąd wiadomo, o kim mowa",
+     "tekst": "Słowo po słowie jest tu: „i Bogiem było Słowo”. Szyk się nie liczy. Rodzajnik ὁ stoi przy λόγος i pokazuje, o kim mówi zdanie: o Słowie. O Nim Jan mówi, że jest Bogiem.",
+     "greka": "θεὸς ἦν ὁ λόγος"
+    },
+    {
+     "typ": "pytanie",
+     "id": "p14",
+     "rodzaj": "wybor",
+     "slowo": "logos",
+     "greka": "θεὸς ἦν ὁ λόγος",
+     "pytanie": "O kim mówi zdanie θεὸς ἦν ὁ λόγος?",
+     "opcje": [
+      "o Słowie",
+      "o początku",
+      "o ludziach"
+     ],
+     "dobra": 1,
+     "dlaczego": "Rodzajnik ὁ stoi przy λόγος. To o Słowie mówimy, że jest Bogiem."
+    },
+    {
+     "typ": "pytanie",
+     "id": "p15",
+     "rodzaj": "zaznacz",
+     "slowo": "theos",
+     "pytanie": "Dotknij słowa „Boga” (biernik).",
+     "dobre": [
+      12
+     ],
+     "dlaczego": "θεόν z końcówką -ν. θεὸς z -ς to mianownik."
+    },
+    {
+     "typ": "pytanie",
+     "id": "p16",
+     "rodzaj": "zaznacz",
+     "pytanie": "Dotknij dowolnego słowa „i”.",
+     "dobre": [
+      6,
+      13
+     ],
+     "dlaczego": "καί: i."
+    },
+    {
+     "typ": "tekst",
+     "rodzaj": "ciekawostka",
+     "tytul": "Alfa i Omega",
+     "tekst": "Pierwsza i ostatnia litera, którą znasz. W Apokalipsie Pan mówi: „Ja jestem Alfa i Omega”, a zaraz tłumaczy: ἡ ἀρχή, początek, i koniec.",
+     "greka": "τὸ ἄλφα καὶ τὸ ὦ",
+     "zrodlo": "Ap 21,6; 22,13; Zorell 1911, s. 31"
+    },
+    {
+     "typ": "pytanie",
+     "id": "p17",
+     "rodzaj": "przypomnij",
+     "slowo": "arche",
+     "pytanie": "Które znane ci słowo z J 1,1 objaśnia Alfę w Apokalipsie?",
+     "odpowiedz": "ἀρχή, początek",
+     "dlaczego": "Alfa to początek alfabetu."
+    },
+    {
+     "typ": "werset",
+     "tekst": "Jeszcze raz, cały werset, bez pomocy. Siedemnaście słów. Na samym początku znałeś z nich jedno.",
+     "nowe": []
+    }
+   ],
+   "spozaJana": [
+    {
+     "slowo": "ἄλφα",
+     "zrodlo": "Zorell 1911, s. 31"
+    },
+    {
+     "slowo": "ν",
+     "zrodlo": "alfabet grecki"
+    },
+    {
+     "slowo": "η",
+     "zrodlo": "alfabet grecki"
+    },
+    {
+     "slowo": "ω",
+     "zrodlo": "alfabet grecki"
+    },
+    {
+     "slowo": "ρ",
+     "zrodlo": "alfabet grecki"
     }
    ]
   }
  ],
  "slowa": [
   {
+   "id": "anthropos",
+   "lemat": "ἄνθρωπος",
+   "naglowek": "ὁ ἄνθρωπος",
+   "wymowa": "ho AN-thrō-pos",
+   "znaczenie": "człowiek",
+   "budowa": [
+    {
+     "czesc": "ἄνθρωπ",
+     "opis": "człowiek"
+    },
+    {
+     "czesc": "ος",
+     "opis": "końcówka: podmiot"
+    }
+   ],
+   "pochodzenie": "pochodzenie niepewne",
+   "zrodlo": "Zorell 1911, s. 50",
+   "rodzina": [],
+   "potomkowie": [
+    {
+     "jezyk": "polski",
+     "slowo": "antropologia"
+    },
+    {
+     "jezyk": "hiszpański",
+     "slowo": "antropología"
+    }
+   ],
+   "miejsce": {
+    "r": 1,
+    "w": 4
+   }
+  },
+  {
    "id": "arche",
    "lemat": "ἀρχή",
    "naglowek": "ἡ ἀρχή",
-   "wymowa": "he arche",
+   "wymowa": "hē ar-CHĒ",
    "znaczenie": "początek",
    "budowa": [
     {
@@ -83,13 +1799,7 @@
      "opis": "końcówka rzeczownika"
     }
    ],
-   "pochodzenie": "Od czasownika ἄρχω: być pierwszym, rządzić; zaczynać.",
-   "spozaJana": [
-    {
-     "slowo": "ἄρχω",
-     "zrodlo": "Zorell 1911, s. 76"
-    }
-   ],
+   "pochodzenie": "Od czasownika ἄρχω: jestem pierwszy, rządzę; zaczynam.",
    "zrodlo": "Zorell 1911, s. 76",
    "rodzina": [],
    "potomkowie": [
@@ -105,7 +1815,428 @@
    "miejsce": {
     "r": 1,
     "w": 1
+   },
+   "spozaJana": [
+    {
+     "slowo": "ἄρχω",
+     "zrodlo": "Zorell 1911, s. 76"
+    }
+   ]
+  },
+  {
+   "id": "basileus",
+   "lemat": "βασιλεύς",
+   "naglowek": "ὁ βασιλεύς",
+   "wymowa": "ho ba-si-LEUS",
+   "znaczenie": "król",
+   "budowa": [
+    {
+     "czesc": "βασιλ",
+     "opis": "król"
+    },
+    {
+     "czesc": "εύς",
+     "opis": "końcówka: podmiot"
+    }
+   ],
+   "pochodzenie": "pochodzenie niepewne",
+   "zrodlo": "Zorell 1911, s. 93",
+   "rodzina": [],
+   "potomkowie": [
+    {
+     "jezyk": "polski",
+     "slowo": "bazylika (dosłownie: królewska)"
+    },
+    {
+     "jezyk": "hiszpański",
+     "slowo": "basílica"
+    }
+   ],
+   "miejsce": {
+    "r": 19,
+    "w": 19
    }
+  },
+  {
+   "id": "charis",
+   "lemat": "χάρις",
+   "naglowek": "ἡ χάρις",
+   "wymowa": "hē CHA-ris",
+   "znaczenie": "łaska",
+   "budowa": [
+    {
+     "czesc": "χαρ",
+     "opis": "rdzeń: życzliwość, radość"
+    },
+    {
+     "czesc": "ις",
+     "opis": "końcówka rzeczownika"
+    }
+   ],
+   "pochodzenie": "Z tego samego rdzenia co χαίρω: raduję się.",
+   "zrodlo": "Zorell 1911, s. 617; Wiktionary, hasła „χάρις” i „charisma”",
+   "rodzina": [
+    {
+     "slowo": "εὐχαριστέω",
+     "znaczenie": "dziękuję"
+    }
+   ],
+   "potomkowie": [
+    {
+     "jezyk": "polski",
+     "slowo": "charyzmat"
+    },
+    {
+     "jezyk": "hiszpański",
+     "slowo": "carisma"
+    }
+   ],
+   "miejsce": {
+    "r": 1,
+    "w": 17
+   }
+  },
+  {
+   "id": "christos",
+   "lemat": "Χριστός",
+   "naglowek": "ὁ Χριστός",
+   "wymowa": "ho chri-STOS",
+   "znaczenie": "namaszczony, Chrystus",
+   "budowa": [
+    {
+     "czesc": "χρισ",
+     "opis": "rdzeń: namaszczać"
+    },
+    {
+     "czesc": "τός",
+     "opis": "ten, któremu to zrobiono"
+    }
+   ],
+   "pochodzenie": "Od czasownika χρίω: namaszczam. Tak grecka Biblia oddaje hebrajskie słowo „Mesjasz”.",
+   "zrodlo": "Zorell 1911, s. 626",
+   "rodzina": [],
+   "potomkowie": [
+    {
+     "jezyk": "polski",
+     "slowo": "Chrystus, chrześcijanin"
+    },
+    {
+     "jezyk": "hiszpański",
+     "slowo": "Cristo, cristiano"
+    }
+   ],
+   "miejsce": {
+    "r": 1,
+    "w": 17
+   },
+   "spozaJana": [
+    {
+     "slowo": "χρίω",
+     "zrodlo": "Zorell 1911, s. 626"
+    }
+   ]
+  },
+  {
+   "id": "eucharisteo",
+   "lemat": "εὐχαριστέω",
+   "naglowek": "εὐχαριστῶ",
+   "wymowa": "eu-cha-ri-STŌ",
+   "znaczenie": "dziękuję",
+   "budowa": [
+    {
+     "czesc": "εὐ",
+     "opis": "dobrze"
+    },
+    {
+     "czesc": "χαριστ",
+     "opis": "od łaski, daru"
+    },
+    {
+     "czesc": "ῶ",
+     "opis": "ja to robię"
+    }
+   ],
+   "pochodzenie": "Od εὐχάριστος: wdzięczny, pamiętający o dobru. W środku jest rdzeń słowa χάρις: łaska.",
+   "zrodlo": "Zorell 1911, s. 232 i 617; Wiktionary, hasła „εὐχαριστέω” i „charisma”",
+   "rodzina": [
+    {
+     "slowo": "χάρις",
+     "znaczenie": "łaska"
+    }
+   ],
+   "potomkowie": [
+    {
+     "jezyk": "polski",
+     "slowo": "Eucharystia"
+    },
+    {
+     "jezyk": "hiszpański",
+     "slowo": "Eucaristía"
+    }
+   ],
+   "miejsce": {
+    "r": 11,
+    "w": 41
+   },
+   "spozaJana": [
+    {
+     "slowo": "εὐχάριστος",
+     "zrodlo": "Zorell 1911, s. 232"
+    }
+   ]
+  },
+  {
+   "id": "iesous",
+   "lemat": "Ἰησοῦς",
+   "naglowek": "ὁ Ἰησοῦς",
+   "wymowa": "ho i-ē-SUS",
+   "znaczenie": "Jezus",
+   "budowa": [
+    {
+     "czesc": "Ἰησοῦ",
+     "opis": "imię hebrajskie Jeszua"
+    },
+    {
+     "czesc": "ς",
+     "opis": "grecka końcówka: podmiot"
+    }
+   ],
+   "pochodzenie": "Hebrajskie imię Jeszua zapisane po grecku. Znaczy: „Pan jest zbawieniem”.",
+   "zrodlo": "Catholic Encyclopedia, hasło „Origin of the Name of Jesus Christ”; Zorell 1911, s. 261",
+   "rodzina": [],
+   "potomkowie": [
+    {
+     "jezyk": "polski",
+     "slowo": "Jezus"
+    },
+    {
+     "jezyk": "hiszpański",
+     "slowo": "Jesús"
+    }
+   ],
+   "miejsce": {
+    "r": 1,
+    "w": 17
+   }
+  },
+  {
+   "id": "kyrios",
+   "lemat": "κύριος",
+   "naglowek": "ὁ κύριος",
+   "wymowa": "ho KÜ-ri-os",
+   "znaczenie": "pan, Pan",
+   "budowa": [
+    {
+     "czesc": "κυρ",
+     "opis": "rdzeń: władza"
+    },
+    {
+     "czesc": "ιος",
+     "opis": "kto ją ma"
+    }
+   ],
+   "pochodzenie": "Od słowa κῦρος: władza, moc. Pan to ten, kto ma władzę.",
+   "zrodlo": "Zorell 1911, s. 325",
+   "rodzina": [],
+   "potomkowie": [
+    {
+     "jezyk": "w liturgii",
+     "slowo": "Kyrie"
+    }
+   ],
+   "miejsce": {
+    "r": 20,
+    "w": 28
+   },
+   "spozaJana": [
+    {
+     "slowo": "κῦρος",
+     "zrodlo": "Zorell 1911, s. 325"
+    }
+   ]
+  },
+  {
+   "id": "logos",
+   "lemat": "λόγος",
+   "naglowek": "ὁ λόγος",
+   "wymowa": "ho LO-gos",
+   "znaczenie": "słowo",
+   "budowa": [
+    {
+     "czesc": "λογ",
+     "opis": "rdzeń: mówić"
+    },
+    {
+     "czesc": "ος",
+     "opis": "końcówka: ktoś lub coś w roli podmiotu"
+    }
+   ],
+   "pochodzenie": "Od czasownika λέγω: mówię. To, co powiedziane, a także rozum, który za tym stoi.",
+   "zrodlo": "Zorell 1911, s. 332",
+   "rodzina": [
+    {
+     "slowo": "λέγω",
+     "znaczenie": "mówię"
+    }
+   ],
+   "potomkowie": [
+    {
+     "jezyk": "polski",
+     "slowo": "logika"
+    },
+    {
+     "jezyk": "hiszpański",
+     "slowo": "lógica"
+    }
+   ],
+   "miejsce": {
+    "r": 1,
+    "w": 1
+   }
+  },
+  {
+   "id": "pater",
+   "lemat": "πατήρ",
+   "naglowek": "ὁ πατήρ",
+   "wymowa": "ho pa-TĒR",
+   "znaczenie": "ojciec, Ojciec",
+   "budowa": [
+    {
+     "czesc": "πατήρ",
+     "opis": "ojciec"
+    },
+    {
+     "czesc": "πάτερ",
+     "opis": "Ojcze! (gdy się zwracasz)"
+    }
+   ],
+   "pochodzenie": "Bardzo stare słowo, wspólne wielu językom: łacińskie pater i hiszpańskie padre to jego krewni, nie potomkowie.",
+   "zrodlo": "Zorell 1911, s. 437; Wiktionary, hasła „πατήρ” i „padre”",
+   "rodzina": [],
+   "potomkowie": [
+    {
+     "jezyk": "krewny łaciński",
+     "slowo": "pater"
+    },
+    {
+     "jezyk": "krewny hiszpański",
+     "slowo": "padre"
+    }
+   ],
+   "miejsce": {
+    "r": 11,
+    "w": 41
+   }
+  },
+  {
+   "id": "phos",
+   "lemat": "φῶς",
+   "naglowek": "τὸ φῶς",
+   "wymowa": "to FŌS",
+   "znaczenie": "światło",
+   "budowa": [
+    {
+     "czesc": "φῶς",
+     "opis": "światło"
+    },
+    {
+     "czesc": "φωτ",
+     "opis": "ten sam rdzeń w innych formach"
+    }
+   ],
+   "pochodzenie": "Ściągnięte ze starszego φάος: światło.",
+   "zrodlo": "Zorell 1911, s. 613",
+   "rodzina": [],
+   "potomkowie": [
+    {
+     "jezyk": "polski",
+     "slowo": "fotografia (pisanie światłem)"
+    },
+    {
+     "jezyk": "hiszpański",
+     "slowo": "fotografía"
+    }
+   ],
+   "miejsce": {
+    "r": 1,
+    "w": 4
+   },
+   "spozaJana": [
+    {
+     "slowo": "φάος",
+     "zrodlo": "Zorell 1911, s. 613"
+    }
+   ]
+  },
+  {
+   "id": "theos",
+   "lemat": "θεός",
+   "naglowek": "ὁ θεός",
+   "wymowa": "ho the-OS",
+   "znaczenie": "Bóg",
+   "budowa": [
+    {
+     "czesc": "θε",
+     "opis": "rdzeń: Bóg"
+    },
+    {
+     "czesc": "ός",
+     "opis": "końcówka: podmiot"
+    }
+   ],
+   "pochodzenie": "pochodzenie niepewne",
+   "zrodlo": "Zorell 1911, s. 251",
+   "rodzina": [],
+   "potomkowie": [
+    {
+     "jezyk": "polski",
+     "slowo": "teologia"
+    },
+    {
+     "jezyk": "hiszpański",
+     "slowo": "teología"
+    }
+   ],
+   "miejsce": {
+    "r": 1,
+    "w": 1
+   }
+  },
+  {
+   "id": "zoe",
+   "lemat": "ζωή",
+   "naglowek": "ἡ ζωή",
+   "wymowa": "hē dzō-Ē",
+   "znaczenie": "życie",
+   "budowa": [
+    {
+     "czesc": "ζω",
+     "opis": "rdzeń: żyć"
+    },
+    {
+     "czesc": "ή",
+     "opis": "końcówka rzeczownika, jak w ἀρχή"
+    }
+   ],
+   "pochodzenie": "Od czasownika ζάω: żyję.",
+   "zrodlo": "Zorell 1911, s. 239",
+   "rodzina": [],
+   "potomkowie": [
+    {
+     "jezyk": "imię",
+     "slowo": "Zoe"
+    }
+   ],
+   "miejsce": {
+    "r": 1,
+    "w": 4
+   },
+   "spozaJana": [
+    {
+     "slowo": "ζάω",
+     "zrodlo": "Zorell 1911, s. 239"
+    }
+   ]
   }
  ]
 }

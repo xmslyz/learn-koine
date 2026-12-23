@@ -1,0 +1,49 @@
+{
+  "id": "eucharisteo",
+  "lemat": "εὐχαριστέω",
+  "naglowek": "εὐχαριστῶ",
+  "wymowa": "eu-cha-ri-STŌ",
+  "znaczenie": "dziękuję",
+  "budowa": [
+    {
+      "czesc": "εὐ",
+      "opis": "dobrze"
+    },
+    {
+      "czesc": "χαριστ",
+      "opis": "od łaski, daru"
+    },
+    {
+      "czesc": "ῶ",
+      "opis": "ja to robię"
+    }
+  ],
+  "pochodzenie": "Od εὐχάριστος: wdzięczny, pamiętający o dobru. W środku jest rdzeń słowa χάρις: łaska.",
+  "zrodlo": "Zorell 1911, s. 232 i 617; Wiktionary, hasła „εὐχαριστέω” i „charisma”",
+  "rodzina": [
+    {
+      "slowo": "χάρις",
+      "znaczenie": "łaska"
+    }
+  ],
+  "potomkowie": [
+    {
+      "jezyk": "polski",
+      "slowo": "Eucharystia"
+    },
+    {
+      "jezyk": "hiszpański",
+      "slowo": "Eucaristía"
+    }
+  ],
+  "miejsce": {
+    "r": 11,
+    "w": 41
+  },
+  "spozaJana": [
+    {
+      "slowo": "εὐχάριστος",
+      "zrodlo": "Zorell 1911, s. 232"
+    }
+  ]
+}

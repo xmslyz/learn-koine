@@ -1,0 +1,34 @@
+{
+  "id": "iesous",
+  "lemat": "Ἰησοῦς",
+  "naglowek": "ὁ Ἰησοῦς",
+  "wymowa": "ho i-ē-SUS",
+  "znaczenie": "Jezus",
+  "budowa": [
+    {
+      "czesc": "Ἰησοῦ",
+      "opis": "imię hebrajskie Jeszua"
+    },
+    {
+      "czesc": "ς",
+      "opis": "grecka końcówka: podmiot"
+    }
+  ],
+  "pochodzenie": "Hebrajskie imię Jeszua zapisane po grecku. Znaczy: „Pan jest zbawieniem”.",
+  "zrodlo": "Catholic Encyclopedia, hasło „Origin of the Name of Jesus Christ”; Zorell 1911, s. 261",
+  "rodzina": [],
+  "potomkowie": [
+    {
+      "jezyk": "polski",
+      "slowo": "Jezus"
+    },
+    {
+      "jezyk": "hiszpański",
+      "slowo": "Jesús"
+    }
+  ],
+  "miejsce": {
+    "r": 1,
+    "w": 17
+  }
+}

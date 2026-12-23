@@ -1,0 +1,40 @@
+{
+  "id": "phos",
+  "lemat": "φῶς",
+  "naglowek": "τὸ φῶς",
+  "wymowa": "to FŌS",
+  "znaczenie": "światło",
+  "budowa": [
+    {
+      "czesc": "φῶς",
+      "opis": "światło"
+    },
+    {
+      "czesc": "φωτ",
+      "opis": "ten sam rdzeń w innych formach"
+    }
+  ],
+  "pochodzenie": "Ściągnięte ze starszego φάος: światło.",
+  "zrodlo": "Zorell 1911, s. 613",
+  "rodzina": [],
+  "potomkowie": [
+    {
+      "jezyk": "polski",
+      "slowo": "fotografia (pisanie światłem)"
+    },
+    {
+      "jezyk": "hiszpański",
+      "slowo": "fotografía"
+    }
+  ],
+  "miejsce": {
+    "r": 1,
+    "w": 4
+  },
+  "spozaJana": [
+    {
+      "slowo": "φάος",
+      "zrodlo": "Zorell 1911, s. 613"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "basileus",
+  "lemat": "βασιλεύς",
+  "naglowek": "ὁ βασιλεύς",
+  "wymowa": "ho ba-si-LEUS",
+  "znaczenie": "król",
+  "budowa": [
+    {
+      "czesc": "βασιλ",
+      "opis": "król"
+    },
+    {
+      "czesc": "εύς",
+      "opis": "końcówka: podmiot"
+    }
+  ],
+  "pochodzenie": "pochodzenie niepewne",
+  "zrodlo": "Zorell 1911, s. 93",
+  "rodzina": [],
+  "potomkowie": [
+    {
+      "jezyk": "polski",
+      "slowo": "bazylika (dosłownie: królewska)"
+    },
+    {
+      "jezyk": "hiszpański",
+      "slowo": "basílica"
+    }
+  ],
+  "miejsce": {
+    "r": 19,
+    "w": 19
+  }
+}

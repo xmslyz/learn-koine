@@ -1,0 +1,36 @@
+{
+  "id": "kyrios",
+  "lemat": "κύριος",
+  "naglowek": "ὁ κύριος",
+  "wymowa": "ho KÜ-ri-os",
+  "znaczenie": "pan, Pan",
+  "budowa": [
+    {
+      "czesc": "κυρ",
+      "opis": "rdzeń: władza"
+    },
+    {
+      "czesc": "ιος",
+      "opis": "kto ją ma"
+    }
+  ],
+  "pochodzenie": "Od słowa κῦρος: władza, moc. Pan to ten, kto ma władzę.",
+  "zrodlo": "Zorell 1911, s. 325",
+  "rodzina": [],
+  "potomkowie": [
+    {
+      "jezyk": "w liturgii",
+      "slowo": "Kyrie"
+    }
+  ],
+  "miejsce": {
+    "r": 20,
+    "w": 28
+  },
+  "spozaJana": [
+    {
+      "slowo": "κῦρος",
+      "zrodlo": "Zorell 1911, s. 325"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "christos",
+  "lemat": "Χριστός",
+  "naglowek": "ὁ Χριστός",
+  "wymowa": "ho chri-STOS",
+  "znaczenie": "namaszczony, Chrystus",
+  "budowa": [
+    {
+      "czesc": "χρισ",
+      "opis": "rdzeń: namaszczać"
+    },
+    {
+      "czesc": "τός",
+      "opis": "ten, któremu to zrobiono"
+    }
+  ],
+  "pochodzenie": "Od czasownika χρίω: namaszczam. Tak grecka Biblia oddaje hebrajskie słowo „Mesjasz”.",
+  "zrodlo": "Zorell 1911, s. 626",
+  "rodzina": [],
+  "potomkowie": [
+    {
+      "jezyk": "polski",
+      "slowo": "Chrystus, chrześcijanin"
+    },
+    {
+      "jezyk": "hiszpański",
+      "slowo": "Cristo, cristiano"
+    }
+  ],
+  "miejsce": {
+    "r": 1,
+    "w": 17
+  },
+  "spozaJana": [
+    {
+      "slowo": "χρίω",
+      "zrodlo": "Zorell 1911, s. 626"
+    }
+  ]
+}

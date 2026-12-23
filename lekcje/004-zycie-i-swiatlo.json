@@ -1,0 +1,239 @@
+{
+  "id": "004-zycie-i-swiatlo",
+  "zapowiedz": "Dziś poznasz słowo, z którego jest „fotografia”.",
+  "werset": {
+    "r": 1,
+    "w": 4,
+    "od": 1,
+    "do": 12
+  },
+  "kroki": [
+    {
+      "typ": "pytanie",
+      "id": "p1",
+      "rodzaj": "przypomnij",
+      "slowo": "kyrios",
+      "pytanie": "Powiedz po grecku: „Panie, zmiłuj się”.",
+      "odpowiedz": "Κύριε ἐλέησον",
+      "dlaczego": "Wołacz: κύριε."
+    },
+    {
+      "typ": "pytanie",
+      "id": "p2",
+      "rodzaj": "przypomnij",
+      "slowo": "logos",
+      "greka": "ὁ λόγος ἦν πρὸς τὸν θεόν",
+      "pytanie": "Przeczytaj i przetłumacz.",
+      "odpowiedz": "ho LO-gos ēn pros ton the-ON: Słowo było u Boga",
+      "dlaczego": "πρὸς τὸν θεόν: u Boga."
+    },
+    {
+      "typ": "pytanie",
+      "id": "p3",
+      "rodzaj": "wybor",
+      "greka": "μου",
+      "pytanie": "Jak czytasz ου?",
+      "opcje": [
+        "o-u",
+        "u",
+        "ü"
+      ],
+      "dobra": 2,
+      "dlaczego": "ου to zawsze jedno „u”. Samo υ to „ü”."
+    },
+    {
+      "typ": "werset",
+      "tekst": "Dzisiejszy werset. Poszukaj słów ἐν, ἦν i καί: znasz je.",
+      "nowe": []
+    },
+    {
+      "typ": "pytanie",
+      "id": "p4",
+      "rodzaj": "zaznacz",
+      "pytanie": "Dotknij słowa „było” (jest tu dwa razy, wystarczy jedno).",
+      "dobre": [
+        4,
+        8
+      ],
+      "dlaczego": "ἦν: był, była, było."
+    },
+    {
+      "typ": "litera",
+      "mala": "ω",
+      "duza": "Ω",
+      "nazwa": "omega",
+      "dzwiek": "długie „o” (samo ο jest krótkie)",
+      "przyklad": "ἐγώ",
+      "przykladWymowa": "e-GŌ (znaczy „ja”)"
+    },
+    {
+      "typ": "litera",
+      "mala": "ζ",
+      "duza": "Ζ",
+      "nazwa": "dzeta",
+      "dzwiek": "„dz”",
+      "przyklad": "ζωή",
+      "przykladWymowa": "dzō-Ē"
+    },
+    {
+      "typ": "pytanie",
+      "id": "p5",
+      "rodzaj": "przypomnij",
+      "greka": "ζωή",
+      "pytanie": "Przeczytaj na głos.",
+      "odpowiedz": "dzō-Ē",
+      "dlaczego": "ζ to „dz”, ω długie „o”, η długie „e”."
+    },
+    {
+      "typ": "slowo",
+      "slowo": "zoe"
+    },
+    {
+      "typ": "tekst",
+      "rodzaj": "ciekawostka",
+      "tytul": "Jak grecka Biblia nazywa Ewę",
+      "tekst": "W Rdz 3,20 Adam nadaje żonie imię Ζωή, „Życie”, „bo ona jest matką wszystkich żyjących”. Hebrajskie „Ewa” też łączy się tam z życiem.",
+      "greka": "Ζωή",
+      "zrodlo": "Rdz 3,20 w Septuagincie; Wiktionary, hasło „Ζωή”"
+    },
+    {
+      "typ": "pytanie",
+      "id": "p6",
+      "rodzaj": "przypomnij",
+      "slowo": "zoe",
+      "greka": "ζωή",
+      "pytanie": "Co znaczy imię Zoe?",
+      "odpowiedz": "życie",
+      "dlaczego": "ζωή: życie, od ζάω: żyję."
+    },
+    {
+      "typ": "litera",
+      "mala": "φ",
+      "duza": "Φ",
+      "nazwa": "fi",
+      "dzwiek": "„f”",
+      "przyklad": "φωνή",
+      "przykladWymowa": "fō-NĒ (znaczy „głos”)"
+    },
+    {
+      "typ": "slowo",
+      "slowo": "phos"
+    },
+    {
+      "typ": "pytanie",
+      "id": "p7",
+      "rodzaj": "wybor",
+      "slowo": "phos",
+      "greka": "φῶς",
+      "pytanie": "Fotografia to dosłownie…",
+      "opcje": [
+        "pisanie światłem",
+        "rysunek życia",
+        "szybki obraz"
+      ],
+      "dobra": 1,
+      "dlaczego": "φῶς, w innych formach φωτ-: światło. Druga część słowa to pisanie."
+    },
+    {
+      "typ": "tekst",
+      "rodzaj": "gramatyka",
+      "tytul": "Trzy rodzajniki",
+      "tekst": "Hiszpański ma el i la. Greka ma trzy, jak polskie ten, ta, to:\n\nὁ λόγος (ho): ten\nἡ ζωή (hē): ta\nτὸ φῶς (to): to\n\nUcz się słowa od razu z rodzajnikiem.",
+      "greka": "ὁ   ἡ   τό"
+    },
+    {
+      "typ": "pytanie",
+      "id": "p8",
+      "rodzaj": "wybor",
+      "slowo": "zoe",
+      "pytanie": "Który rodzajnik pasuje do ζωή?",
+      "opcje": [
+        "ὁ",
+        "ἡ",
+        "τό"
+      ],
+      "dobra": 2,
+      "dlaczego": "ζωή jest rodzaju żeńskiego, jak ἀρχή: ἡ ζωή."
+    },
+    {
+      "typ": "pytanie",
+      "id": "p9",
+      "rodzaj": "zaznacz",
+      "slowo": "phos",
+      "pytanie": "Dotknij rodzajnika przy słowie „światło”.",
+      "dobre": [
+        9
+      ],
+      "dlaczego": "τὸ φῶς: rodzaj nijaki, jak polskie „to światło”."
+    },
+    {
+      "typ": "slowo",
+      "slowo": "anthropos"
+    },
+    {
+      "typ": "tekst",
+      "rodzaj": "gramatyka",
+      "tytul": "Światło ludzi",
+      "tekst": "τῶν ἀνθρώπων (tōn an-THRŌ-pōn) znaczy „ludzi”. Czyje światło? Ludzi. To dopełniacz.\n\nKońcówka -ων mówi: czyj, i to wielu naraz.",
+      "greka": "τῶν ἀνθρώπων"
+    },
+    {
+      "typ": "pytanie",
+      "id": "p10",
+      "rodzaj": "przypomnij",
+      "slowo": "anthropos",
+      "greka": "τῶν ἀνθρώπων",
+      "pytanie": "Po czym poznasz tu „czyj?” w liczbie mnogiej?",
+      "odpowiedz": "po końcówce -ων",
+      "dlaczego": "I rodzajnik, i rzeczownik kończą się na -ων."
+    },
+    {
+      "typ": "tekst",
+      "rodzaj": "gramatyka",
+      "tytul": "W Nim",
+      "tekst": "αὐτῷ (au-TŌ) znaczy „nim”. αυ czytamy „au”, a kreseczki pod ω nie czytamy, tak jak w ἀρχῇ.",
+      "greka": "ἐν αὐτῷ"
+    },
+    {
+      "typ": "werset",
+      "tekst": "Przeczytaj na głos: en au-TŌ dzō-Ē ēn, kaj hē dzō-Ē ēn to FŌS tōn an-THRŌ-pōn.",
+      "nowe": [
+        3,
+        10,
+        12
+      ]
+    },
+    {
+      "typ": "pytanie",
+      "id": "p11",
+      "rodzaj": "przypomnij",
+      "greka": "ἐν αὐτῷ ζωὴ ἦν καὶ ἡ ζωὴ ἦν τὸ φῶς τῶν ἀνθρώπων",
+      "pytanie": "Co znaczy cały werset?",
+      "odpowiedz": "W Nim było życie, a życie było światłem ludzi",
+      "dlaczego": "ἐν αὐτῷ: w Nim. ζωή: życie. φῶς: światło. τῶν ἀνθρώπων: ludzi."
+    },
+    {
+      "typ": "tekst",
+      "rodzaj": "ciekawostka",
+      "tytul": "Hymn przy zapalaniu lamp",
+      "tekst": "Kościoły Wschodu śpiewają na nieszporach Φῶς ἱλαρόν (FŌS hi-la-RON), „Światło pogodne”. Już św. Bazyli w IV wieku pisał, że dziękczynienie przy zapalaniu lamp jest dawne, a jego autor nieznany.",
+      "greka": "Φῶς ἱλαρόν",
+      "zrodlo": "św. Bazyli, O Duchu Świętym 29,73; Wikipedia, „Phos Hilaron”"
+    },
+    {
+      "typ": "werset",
+      "tekst": "Jeszcze raz na głos, bez pomocy. Dwanaście słów.",
+      "nowe": []
+    }
+  ],
+  "spozaJana": [
+    {
+      "slowo": "ἐλέησον",
+      "zrodlo": "Mt 20,30 (SBLGNT)"
+    },
+    {
+      "slowo": "ἱλαρόν",
+      "zrodlo": "Wikipedia, „Phos Hilaron”"
+    }
+  ]
+}

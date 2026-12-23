@@ -1,0 +1,241 @@
+{
+  "id": "002-u-boga",
+  "zapowiedz": "Dziś pięć nowych liter i słowo, z którego jest „teologia”.",
+  "werset": {
+    "r": 1,
+    "w": 1,
+    "od": 6,
+    "do": 12
+  },
+  "kroki": [
+    {
+      "typ": "pytanie",
+      "id": "p1",
+      "rodzaj": "przypomnij",
+      "slowo": "arche",
+      "greka": "Ἐν ἀρχῇ",
+      "pytanie": "Przeczytaj i powiedz, co znaczy.",
+      "odpowiedz": "en ar-CHĒ: na początku",
+      "dlaczego": "ἐν: w, na. ἀρχή: początek. Kreseczki pod η nie czytamy."
+    },
+    {
+      "typ": "pytanie",
+      "id": "p2",
+      "rodzaj": "przypomnij",
+      "slowo": "logos",
+      "pytanie": "Jak jest po grecku „Słowo”? Powiedz na głos, z rodzajnikiem.",
+      "odpowiedz": "ὁ λόγος, ho LO-gos",
+      "dlaczego": "Rdzeń λογ, jak w „logika”."
+    },
+    {
+      "typ": "pytanie",
+      "id": "p3",
+      "rodzaj": "wybor",
+      "pytanie": "Która litera to „r”?",
+      "opcje": [
+        "ρ",
+        "π",
+        "χ"
+      ],
+      "dobra": 1,
+      "dlaczego": "ρ to „r”. χ to „ch”. Literę π poznasz za chwilę."
+    },
+    {
+      "typ": "werset",
+      "tekst": "Dalszy ciąg pierwszego zdania Jana. Trzy słowa już znasz.",
+      "nowe": [
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "typ": "litera",
+      "mala": "κ",
+      "duza": "Κ",
+      "nazwa": "kappa",
+      "dzwiek": "„k”",
+      "przyklad": "ἐκ",
+      "przykladWymowa": "ek (znaczy „z”)"
+    },
+    {
+      "typ": "litera",
+      "mala": "τ",
+      "duza": "Τ",
+      "nazwa": "tau",
+      "dzwiek": "„t”",
+      "przyklad": "τότε",
+      "przykladWymowa": "TO-te (znaczy „wtedy”)"
+    },
+    {
+      "typ": "litera",
+      "mala": "ι",
+      "duza": "Ι",
+      "nazwa": "jota",
+      "dzwiek": "„i”. Bez kropki. Po innej samogłosce brzmi jak „j”",
+      "przyklad": "τί",
+      "przykladWymowa": "ti (znaczy „co?”)"
+    },
+    {
+      "typ": "pytanie",
+      "id": "p4",
+      "rodzaj": "przypomnij",
+      "greka": "καί",
+      "pytanie": "Przeczytaj na głos. α i ι razem czytaj jak „aj”.",
+      "odpowiedz": "kaj",
+      "dlaczego": "κ to „k”, αι to „aj”."
+    },
+    {
+      "typ": "tekst",
+      "rodzaj": "gramatyka",
+      "tytul": "Najczęstszy spójnik",
+      "tekst": "καί znaczy „i”. U Jana jest ponad 800 razy, więc właśnie zyskałeś spory kawałek Ewangelii.",
+      "greka": "καί"
+    },
+    {
+      "typ": "pytanie",
+      "id": "p5",
+      "rodzaj": "zaznacz",
+      "pytanie": "Dotknij słowa „i”.",
+      "dobre": [
+        6
+      ],
+      "dlaczego": "To καὶ, pierwsze słowo tego fragmentu."
+    },
+    {
+      "typ": "litera",
+      "mala": "π",
+      "duza": "Π",
+      "nazwa": "pi",
+      "dzwiek": "„p”. Znasz ją z matematyki",
+      "przyklad": "πρός",
+      "przykladWymowa": "pros (znaczy „ku, przy, u”)"
+    },
+    {
+      "typ": "litera",
+      "mala": "θ",
+      "duza": "Θ",
+      "nazwa": "theta",
+      "dzwiek": "„th”: „t” z lekkim chuchnięciem",
+      "przyklad": "θεός",
+      "przykladWymowa": "the-OS"
+    },
+    {
+      "typ": "pytanie",
+      "id": "p6",
+      "rodzaj": "wybor",
+      "greka": "πρός",
+      "pytanie": "Jak przeczytasz to słowo?",
+      "opcje": [
+        "pros",
+        "ros",
+        "pron"
+      ],
+      "dobra": 1,
+      "dlaczego": "π to „p”, ρ to „r”, ς to „s” na końcu."
+    },
+    {
+      "typ": "slowo",
+      "slowo": "theos"
+    },
+    {
+      "typ": "pytanie",
+      "id": "p7",
+      "rodzaj": "wybor",
+      "slowo": "theos",
+      "greka": "θεός",
+      "pytanie": "Które polskie słowo ma ten rdzeń?",
+      "opcje": [
+        "teoria",
+        "teologia",
+        "telefon"
+      ],
+      "dobra": 2,
+      "dlaczego": "Teologia: θεός i λόγος, mowa o Bogu. Teoria i telefon tylko podobnie się zaczynają."
+    },
+    {
+      "typ": "tekst",
+      "rodzaj": "ciekawostka",
+      "tytul": "Jan zaczyna jak Księga Rodzaju",
+      "tekst": "Grecka Biblia, którą czytali pierwsi chrześcijanie, zaczyna się tak: ἐν ἀρχῇ ἐποίησεν ὁ θεός, „na początku stworzył Bóg” (czytaj: e-POJ-ē-sen, „stworzył”). Jan otwiera Ewangelię tymi samymi dwoma słowami.",
+      "greka": "ἐν ἀρχῇ ἐποίησεν ὁ θεός",
+      "zrodlo": "Rdz 1,1 w Septuagincie; Zorell 1911, s. 76"
+    },
+    {
+      "typ": "pytanie",
+      "id": "p8",
+      "rodzaj": "przypomnij",
+      "slowo": "arche",
+      "pytanie": "Które dwa słowa są wspólne dla Rdz 1,1 i J 1,1?",
+      "odpowiedz": "ἐν ἀρχῇ, na początku",
+      "dlaczego": "Oba teksty zaczynają się od „na początku”."
+    },
+    {
+      "typ": "tekst",
+      "rodzaj": "gramatyka",
+      "tytul": "Końcówka mówi, kto jest kim",
+      "tekst": "Po polsku: Bóg stworzył, ale: widzę Boga. Zmienia się koniec słowa. To jest przypadek.\n\nὁ θεός: Bóg (mianownik, kto?)\nτὸν θεόν: Boga (biernik, kogo?)\n\nNa razie wystarczy: -ς to „kto”, -ν to „kogo”.",
+      "greka": "ὁ θεός   τὸν θεόν"
+    },
+    {
+      "typ": "pytanie",
+      "id": "p9",
+      "rodzaj": "wybor",
+      "pytanie": "Która forma odpowiada na pytanie „kogo?”",
+      "opcje": [
+        "ὁ θεός",
+        "τὸν θεόν"
+      ],
+      "dobra": 2,
+      "dlaczego": "Końcówka -ν: biernik. Zmienia się też rodzajnik, z ὁ na τόν."
+    },
+    {
+      "typ": "tekst",
+      "rodzaj": "gramatyka",
+      "tytul": "Znaczki nad literami",
+      "tekst": "Oprócz haczyków zobaczysz kreski ´ ` i daszek ῀. To akcenty. Dla ciebie znaczą to samo: tę sylabę mów mocniej.\n\nDlatego πρός i πρὸς to to samo słowo.",
+      "greka": "πρός   πρὸς"
+    },
+    {
+      "typ": "tekst",
+      "rodzaj": "gramatyka",
+      "tytul": "πρός: ku, przy, u",
+      "tekst": "Po πρός stoi tutaj „kogo?”, czyli τὸν θεόν. Podstawowy obraz to kierunek: ku komuś. Wulgata tłumaczy apud Deum, a po polsku mówimy „u Boga”.",
+      "greka": "πρὸς τὸν θεόν"
+    },
+    {
+      "typ": "werset",
+      "tekst": "Przeczytaj na głos: kaj ho LO-gos ēn pros ton the-ON.",
+      "nowe": [
+        6,
+        10,
+        12
+      ]
+    },
+    {
+      "typ": "pytanie",
+      "id": "p10",
+      "rodzaj": "zaznacz",
+      "slowo": "theos",
+      "pytanie": "Dotknij słowa „Boga”.",
+      "dobre": [
+        12
+      ],
+      "dlaczego": "θεόν: rdzeń θε i końcówka -ν."
+    },
+    {
+      "typ": "pytanie",
+      "id": "p11",
+      "rodzaj": "przypomnij",
+      "greka": "καὶ ὁ λόγος ἦν πρὸς τὸν θεόν",
+      "pytanie": "Co znaczy to zdanie?",
+      "odpowiedz": "a Słowo było u Boga (dosłownie: i Słowo było u Boga)",
+      "dlaczego": "καί: i. ἦν: było. πρὸς τὸν θεόν: u Boga."
+    },
+    {
+      "typ": "werset",
+      "tekst": "Jeszcze raz na głos, bez pomocy.",
+      "nowe": []
+    }
+  ]
+}

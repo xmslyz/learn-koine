@@ -1,0 +1,34 @@
+{
+  "id": "anthropos",
+  "lemat": "ἄνθρωπος",
+  "naglowek": "ὁ ἄνθρωπος",
+  "wymowa": "ho AN-thrō-pos",
+  "znaczenie": "człowiek",
+  "budowa": [
+    {
+      "czesc": "ἄνθρωπ",
+      "opis": "człowiek"
+    },
+    {
+      "czesc": "ος",
+      "opis": "końcówka: podmiot"
+    }
+  ],
+  "pochodzenie": "pochodzenie niepewne",
+  "zrodlo": "Zorell 1911, s. 50",
+  "rodzina": [],
+  "potomkowie": [
+    {
+      "jezyk": "polski",
+      "slowo": "antropologia"
+    },
+    {
+      "jezyk": "hiszpański",
+      "slowo": "antropología"
+    }
+  ],
+  "miejsce": {
+    "r": 1,
+    "w": 4
+  }
+}

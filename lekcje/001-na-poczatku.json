@@ -1,0 +1,227 @@
+{
+  "id": "001-na-poczatku",
+  "zapowiedz": "Dziś przeczytasz po grecku pierwsze pięć słów Ewangelii Jana.",
+  "werset": {
+    "r": 1,
+    "w": 1,
+    "od": 1,
+    "do": 5
+  },
+  "kroki": [
+    {
+      "typ": "pytanie",
+      "id": "p1",
+      "rodzaj": "przypomnij",
+      "greka": "ἀμήν",
+      "pytanie": "To słowo już znasz. Przeczytaj je na głos.",
+      "odpowiedz": "a-MĒN",
+      "dlaczego": "η to długie „e”, ν to „n”."
+    },
+    {
+      "typ": "pytanie",
+      "id": "p2",
+      "rodzaj": "przypomnij",
+      "greka": "λόγος",
+      "pytanie": "A to? Przeczytaj na głos.",
+      "odpowiedz": "LO-gos",
+      "dlaczego": "γ to „g”, a ς to „s” na końcu słowa."
+    },
+    {
+      "typ": "tekst",
+      "rodzaj": "gramatyka",
+      "tytul": "Jak zapisuję wymowę",
+      "tekst": "Sylaba z akcentem jest dużymi literami: LO-gos. Kreska nad samogłoską znaczy: długo. Dlatego ē to długie „e”, a zwykłe e jest krótkie."
+    },
+    {
+      "typ": "tekst",
+      "rodzaj": "ciekawostka",
+      "tytul": "Amen dwa razy",
+      "tekst": "To słowo hebrajskie. Jego rdzeń mówi o czymś mocnym i pewnym. U Jana Jezus nigdy nie mówi go raz, zawsze dwa razy: „Amen, amen, mówię wam”.",
+      "greka": "ἀμὴν ἀμὴν",
+      "zrodlo": "Zorell 1911, s. 34; policzone w tekście Jana: 25 miejsc, w każdym podwójnie"
+    },
+    {
+      "typ": "pytanie",
+      "id": "p3",
+      "rodzaj": "wybor",
+      "pytanie": "Co niesie rdzeń słowa „amen”?",
+      "opcje": [
+        "pewność",
+        "prośbę",
+        "koniec"
+      ],
+      "dobra": 1,
+      "dlaczego": "Rdzeń hebrajski oznacza coś mocnego, pewnego. Kończymy nim modlitwę, ale „koniec” to nie jego znaczenie."
+    },
+    {
+      "typ": "werset",
+      "tekst": "Dzisiejszy werset. Poszukaj w nim słowa, które już znasz.",
+      "nowe": []
+    },
+    {
+      "typ": "pytanie",
+      "id": "p4",
+      "rodzaj": "zaznacz",
+      "slowo": "logos",
+      "pytanie": "Dotknij słowa, które już umiesz przeczytać.",
+      "dobre": [
+        5
+      ],
+      "dlaczego": "To λόγος, ostatnie z pięciu."
+    },
+    {
+      "typ": "litera",
+      "mala": "ε",
+      "duza": "Ε",
+      "nazwa": "epsilon",
+      "dzwiek": "krótkie „e”",
+      "przyklad": "ἐν",
+      "przykladWymowa": "en (znaczy „w” albo „na”)"
+    },
+    {
+      "typ": "pytanie",
+      "id": "p5",
+      "rodzaj": "wybor",
+      "pytanie": "Która litera to krótkie „e”?",
+      "opcje": [
+        "η",
+        "ε",
+        "α"
+      ],
+      "dobra": 2,
+      "dlaczego": "ε jest krótkie. η to długie „e”, jak w ἀμήν."
+    },
+    {
+      "typ": "litera",
+      "mala": "ρ",
+      "duza": "Ρ",
+      "nazwa": "ro",
+      "dzwiek": "„r”. Wygląda jak polskie p, ale to pułapka",
+      "przyklad": "γάρ",
+      "przykladWymowa": "gar (znaczy „bo”)"
+    },
+    {
+      "typ": "litera",
+      "mala": "χ",
+      "duza": "Χ",
+      "nazwa": "chi",
+      "dzwiek": "„ch”. Wygląda jak x, ale to też pułapka",
+      "przyklad": "ἀρχή",
+      "przykladWymowa": "ar-CHĒ"
+    },
+    {
+      "typ": "pytanie",
+      "id": "p6",
+      "rodzaj": "wybor",
+      "greka": "ἀρχή",
+      "pytanie": "Jak przeczytasz to słowo?",
+      "opcje": [
+        "apxe",
+        "ar-CHĒ",
+        "ar-KSĒ"
+      ],
+      "dobra": 2,
+      "dlaczego": "ρ to „r”, χ to „ch”, η to długie „e”."
+    },
+    {
+      "typ": "slowo",
+      "slowo": "arche"
+    },
+    {
+      "typ": "pytanie",
+      "id": "p7",
+      "rodzaj": "przypomnij",
+      "slowo": "arche",
+      "greka": "ἀρχή",
+      "pytanie": "Co znaczy to słowo? Pomyśl o archeologii.",
+      "odpowiedz": "początek",
+      "dlaczego": "Archeologia zajmuje się tym, co było na początku."
+    },
+    {
+      "typ": "tekst",
+      "rodzaj": "gramatyka",
+      "tytul": "Kreseczka pod literą",
+      "tekst": "W wersecie zobaczysz ἀρχῇ, z małą kreseczką pod η. To dawne „i”. Nie czytamy go: dalej mówisz ar-CHĒ.",
+      "greka": "ἀρχῇ"
+    },
+    {
+      "typ": "tekst",
+      "rodzaj": "gramatyka",
+      "tytul": "Haczyk nad samogłoską",
+      "tekst": "Greckie słowo, które zaczyna się samogłoską, ma nad nią haczyk.\n\nOtwarty w lewo (ἐν): nic nie słychać, czytasz „en”.\nOtwarty w prawo (ὁ): na początku słychać „h”, czytasz „ho”.",
+      "greka": "ἐν   ὁ"
+    },
+    {
+      "typ": "pytanie",
+      "id": "p8",
+      "rodzaj": "wybor",
+      "greka": "ὁ",
+      "pytanie": "Jak przeczytasz to jedno słówko?",
+      "opcje": [
+        "o",
+        "ho",
+        "os"
+      ],
+      "dobra": 2,
+      "dlaczego": "Haczyk otwarty w prawo to „h”. Razem: ho."
+    },
+    {
+      "typ": "slowo",
+      "slowo": "logos"
+    },
+    {
+      "typ": "tekst",
+      "rodzaj": "gramatyka",
+      "tytul": "Dwa małe słówka",
+      "tekst": "ἦν (czytaj: ēn) znaczy „był, była, było”.\n\nὁ (ho) to rodzajnik, jak hiszpańskie „el”. Polski go nie ma, więc w tłumaczeniu znika.",
+      "greka": "ἦν   ὁ"
+    },
+    {
+      "typ": "pytanie",
+      "id": "p9",
+      "rodzaj": "zaznacz",
+      "pytanie": "Dotknij słowa, które znaczy „było”.",
+      "dobre": [
+        3
+      ],
+      "dlaczego": "To ἦν, trzecie słowo."
+    },
+    {
+      "typ": "werset",
+      "tekst": "Przeczytaj na głos: en ar-CHĒ ēn ho LO-gos.",
+      "nowe": [
+        2,
+        5
+      ]
+    },
+    {
+      "typ": "pytanie",
+      "id": "p10",
+      "rodzaj": "przypomnij",
+      "greka": "Ἐν ἀρχῇ ἦν ὁ λόγος",
+      "pytanie": "Co znaczy całe zdanie?",
+      "odpowiedz": "Na początku było Słowo",
+      "dlaczego": "ἐν ἀρχῇ: na początku. ἦν: było. ὁ λόγος: Słowo."
+    },
+    {
+      "typ": "pytanie",
+      "id": "p11",
+      "rodzaj": "wybor",
+      "slowo": "logos",
+      "greka": "ὁ λόγος",
+      "pytanie": "Kogo Jan nazywa tutaj „ὁ λόγος”? Podpowiedź: w J 1,14 to „Słowo stało się ciałem”.",
+      "opcje": [
+        "Pismo Święte",
+        "Syna Bożego",
+        "rozum ludzki"
+      ],
+      "dobra": 2,
+      "dlaczego": "Ciałem stał się Syn Boży, Jezus Chrystus. Słowo jest tu Osobą."
+    },
+    {
+      "typ": "werset",
+      "tekst": "Jeszcze raz na głos, bez pomocy. Pięć słów i wszystkie rozumiesz.",
+      "nowe": []
+    }
+  ]
+}

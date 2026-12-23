@@ -1,0 +1,40 @@
+{
+  "id": "arche",
+  "lemat": "ἀρχή",
+  "naglowek": "ἡ ἀρχή",
+  "wymowa": "hē ar-CHĒ",
+  "znaczenie": "początek",
+  "budowa": [
+    {
+      "czesc": "ἀρχ",
+      "opis": "rdzeń: być pierwszym"
+    },
+    {
+      "czesc": "ή",
+      "opis": "końcówka rzeczownika"
+    }
+  ],
+  "pochodzenie": "Od czasownika ἄρχω: jestem pierwszy, rządzę; zaczynam.",
+  "zrodlo": "Zorell 1911, s. 76",
+  "rodzina": [],
+  "potomkowie": [
+    {
+      "jezyk": "polski",
+      "slowo": "archeologia, monarchia"
+    },
+    {
+      "jezyk": "hiszpański",
+      "slowo": "monarquía"
+    }
+  ],
+  "miejsce": {
+    "r": 1,
+    "w": 1
+  },
+  "spozaJana": [
+    {
+      "slowo": "ἄρχω",
+      "zrodlo": "Zorell 1911, s. 76"
+    }
+  ]
+}

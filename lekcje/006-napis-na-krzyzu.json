@@ -1,0 +1,317 @@
+{
+  "id": "006-napis-na-krzyzu",
+  "zapowiedz": "Dziś ostatnie cztery litery i napis z krzyża w oryginale.",
+  "werset": {
+    "r": 19,
+    "w": 19,
+    "od": 15,
+    "do": 21
+  },
+  "kroki": [
+    {
+      "typ": "pytanie",
+      "id": "p1",
+      "rodzaj": "przypomnij",
+      "slowo": "eucharisteo",
+      "pytanie": "Jak jest po grecku „dziękuję”?",
+      "odpowiedz": "εὐχαριστῶ, eu-cha-ri-STŌ",
+      "dlaczego": "εὐ i χάρις."
+    },
+    {
+      "typ": "pytanie",
+      "id": "p2",
+      "rodzaj": "przypomnij",
+      "slowo": "pater",
+      "greka": "Πάτερ",
+      "pytanie": "Przeczytaj i przetłumacz.",
+      "odpowiedz": "PA-ter: Ojcze!",
+      "dlaczego": "Wołacz od πατήρ."
+    },
+    {
+      "typ": "pytanie",
+      "id": "p3",
+      "rodzaj": "wybor",
+      "slowo": "anthropos",
+      "greka": "τῶν ἀνθρώπων",
+      "pytanie": "Co mówi końcówka -ων w τῶν ἀνθρώπων?",
+      "opcje": [
+        "kto?",
+        "czyj? (wielu)",
+        "do kogo?"
+      ],
+      "dobra": 2,
+      "dlaczego": "Światło ludzi: czyje? Dopełniacz liczby mnogiej."
+    },
+    {
+      "typ": "werset",
+      "tekst": "Napis, który Piłat kazał umieścić na krzyżu. Które słowo rozpoznajesz?",
+      "nowe": []
+    },
+    {
+      "typ": "slowo",
+      "slowo": "iesous"
+    },
+    {
+      "typ": "pytanie",
+      "id": "p4",
+      "rodzaj": "zaznacz",
+      "slowo": "iesous",
+      "pytanie": "Dotknij imienia Jezus.",
+      "dobre": [
+        15
+      ],
+      "dlaczego": "Ἰησοῦς: i-ē-SUS, trzy sylaby."
+    },
+    {
+      "typ": "litera",
+      "mala": "β",
+      "duza": "Β",
+      "nazwa": "beta",
+      "dzwiek": "„b”",
+      "przyklad": "βασιλεύς",
+      "przykladWymowa": "ba-si-LEUS"
+    },
+    {
+      "typ": "litera",
+      "mala": "δ",
+      "duza": "Δ",
+      "nazwa": "delta",
+      "dzwiek": "„d”",
+      "przyklad": "δέ",
+      "przykladWymowa": "de (znaczy „a, zaś”)"
+    },
+    {
+      "typ": "pytanie",
+      "id": "p5",
+      "rodzaj": "wybor",
+      "pytanie": "Która litera to „d”?",
+      "opcje": [
+        "β",
+        "δ",
+        "θ"
+      ],
+      "dobra": 2,
+      "dlaczego": "δ to „d”, β to „b”, θ to „th”."
+    },
+    {
+      "typ": "slowo",
+      "slowo": "basileus"
+    },
+    {
+      "typ": "pytanie",
+      "id": "p6",
+      "rodzaj": "przypomnij",
+      "slowo": "basileus",
+      "greka": "βασιλεύς",
+      "pytanie": "Co znaczy? Pomyśl, czym jest bazylika.",
+      "odpowiedz": "król",
+      "dlaczego": "Bazylika to dosłownie budowla królewska."
+    },
+    {
+      "typ": "tekst",
+      "rodzaj": "gramatyka",
+      "tytul": "Dwa słowa do przeczytania",
+      "tekst": "Ναζωραῖος (na-dzō-RAJ-os): Nazarejczyk\nἸουδαίων (i-u-DAJ-ōn): Żydów\n\nCzyj król? Żydów. Końcówka -ων, jak w „światło ludzi”.",
+      "greka": "Ναζωραῖος   τῶν Ἰουδαίων"
+    },
+    {
+      "typ": "pytanie",
+      "id": "p7",
+      "rodzaj": "zaznacz",
+      "pytanie": "Dotknij słowa, które odpowiada na pytanie „czyj król?”.",
+      "dobre": [
+        21
+      ],
+      "dlaczego": "Ἰουδαίων: końcówka -ων, czyj."
+    },
+    {
+      "typ": "litera",
+      "mala": "ξ",
+      "duza": "Ξ",
+      "nazwa": "ksi",
+      "dzwiek": "„ks”",
+      "przyklad": "δόξα",
+      "przykladWymowa": "DO-ksa (znaczy „chwała”)"
+    },
+    {
+      "typ": "pytanie",
+      "id": "p8",
+      "rodzaj": "wybor",
+      "greka": "δόξα",
+      "pytanie": "Jak nazywa się modlitwa „Chwała Ojcu…”? Użyj słowa δόξα.",
+      "opcje": [
+        "doksologia",
+        "ortografia",
+        "doktryna"
+      ],
+      "dobra": 1,
+      "dlaczego": "δόξα i λόγος: słowo chwały."
+    },
+    {
+      "typ": "litera",
+      "mala": "ψ",
+      "duza": "Ψ",
+      "nazwa": "psi",
+      "dzwiek": "„ps”",
+      "przyklad": "ψυχή",
+      "przykladWymowa": "psü-CHĒ (znaczy „dusza, życie”)"
+    },
+    {
+      "typ": "pytanie",
+      "id": "p9",
+      "rodzaj": "przypomnij",
+      "greka": "ψυχή",
+      "pytanie": "Przeczytaj. Jakie polskie słowo od tego pochodzi?",
+      "odpowiedz": "psü-CHĒ: psychologia, psychika",
+      "dlaczego": "ψ to „ps”, υ „ü”, χ „ch”."
+    },
+    {
+      "typ": "tekst",
+      "rodzaj": "gramatyka",
+      "tytul": "Masz cały alfabet",
+      "tekst": "To były ostatnie litery. Znasz już wszystkie 24. Oto cały alfabet po kolei.\n\nZostała jedna para, której jeszcze nie było: ει czytamy „ej”.",
+      "greka": "α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ σ τ υ φ χ ψ ω"
+    },
+    {
+      "typ": "werset",
+      "tekst": "Przeczytaj na głos: i-ē-SUS ho na-dzō-RAJ-os, ho ba-si-LEUS tōn i-u-DAJ-ōn.",
+      "nowe": [
+        15,
+        19
+      ]
+    },
+    {
+      "typ": "pytanie",
+      "id": "p10",
+      "rodzaj": "przypomnij",
+      "slowo": "basileus",
+      "greka": "Ἰησοῦς ὁ Ναζωραῖος ὁ βασιλεὺς τῶν Ἰουδαίων",
+      "pytanie": "Co znaczy napis?",
+      "odpowiedz": "Jezus Nazarejczyk, Król Żydów",
+      "dlaczego": "ὁ βασιλεύς: król. τῶν Ἰουδαίων: Żydów."
+    },
+    {
+      "typ": "tekst",
+      "rodzaj": "ciekawostka",
+      "tytul": "Trzy języki na krzyżu",
+      "tekst": "Jan zapisał, że napis był po hebrajsku, łacinie i grecku. Nasze INRI to pierwsze litery łacińskie: Iesus Nazarenus Rex Iudaeorum. Ty właśnie przeczytałeś wersję grecką.",
+      "zrodlo": "J 19,19-20; Wulgata"
+    },
+    {
+      "typ": "pytanie",
+      "id": "p11",
+      "rodzaj": "wybor",
+      "pytanie": "Z jakiego języka jest skrót INRI?",
+      "opcje": [
+        "z greckiego",
+        "z łaciny",
+        "z hebrajskiego"
+      ],
+      "dobra": 2,
+      "dlaczego": "R to rex, łaciński król. Po grecku byłoby β, od βασιλεύς."
+    },
+    {
+      "typ": "werset",
+      "tekst": "Jeszcze raz na głos, bez pomocy.",
+      "nowe": []
+    }
+  ],
+  "spozaJana": [
+    {
+      "slowo": "α",
+      "zrodlo": "alfabet grecki"
+    },
+    {
+      "slowo": "β",
+      "zrodlo": "alfabet grecki"
+    },
+    {
+      "slowo": "γ",
+      "zrodlo": "alfabet grecki"
+    },
+    {
+      "slowo": "δ",
+      "zrodlo": "alfabet grecki"
+    },
+    {
+      "slowo": "ε",
+      "zrodlo": "alfabet grecki"
+    },
+    {
+      "slowo": "ζ",
+      "zrodlo": "alfabet grecki"
+    },
+    {
+      "slowo": "η",
+      "zrodlo": "alfabet grecki"
+    },
+    {
+      "slowo": "θ",
+      "zrodlo": "alfabet grecki"
+    },
+    {
+      "slowo": "ι",
+      "zrodlo": "alfabet grecki"
+    },
+    {
+      "slowo": "κ",
+      "zrodlo": "alfabet grecki"
+    },
+    {
+      "slowo": "λ",
+      "zrodlo": "alfabet grecki"
+    },
+    {
+      "slowo": "μ",
+      "zrodlo": "alfabet grecki"
+    },
+    {
+      "slowo": "ν",
+      "zrodlo": "alfabet grecki"
+    },
+    {
+      "slowo": "ξ",
+      "zrodlo": "alfabet grecki"
+    },
+    {
+      "slowo": "ο",
+      "zrodlo": "alfabet grecki"
+    },
+    {
+      "slowo": "π",
+      "zrodlo": "alfabet grecki"
+    },
+    {
+      "slowo": "ρ",
+      "zrodlo": "alfabet grecki"
+    },
+    {
+      "slowo": "σ",
+      "zrodlo": "alfabet grecki"
+    },
+    {
+      "slowo": "τ",
+      "zrodlo": "alfabet grecki"
+    },
+    {
+      "slowo": "υ",
+      "zrodlo": "alfabet grecki"
+    },
+    {
+      "slowo": "φ",
+      "zrodlo": "alfabet grecki"
+    },
+    {
+      "slowo": "χ",
+      "zrodlo": "alfabet grecki"
+    },
+    {
+      "slowo": "ψ",
+      "zrodlo": "alfabet grecki"
+    },
+    {
+      "slowo": "ω",
+      "zrodlo": "alfabet grecki"
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "id": "007-caly-pierwszy-werset",
+  "zapowiedz": "Dziś nic nowego: sam przeczytasz cały pierwszy werset Jana.",
+  "werset": {
+    "r": 1,
+    "w": 1,
+    "od": 1,
+    "do": 17
+  },
+  "kroki": [
+    {
+      "typ": "tekst",
+      "rodzaj": "gramatyka",
+      "tytul": "Dzień bez nowych słów",
+      "tekst": "Dziś tylko zbierasz to, co już masz. Najpierw kilka liter i słów, potem cały werset J 1,1."
+    },
+    {
+      "typ": "pytanie",
+      "id": "p1",
+      "rodzaj": "wybor",
+      "greka": "ν",
+      "pytanie": "Jak czytasz ν?",
+      "opcje": [
+        "w",
+        "n",
+        "u"
+      ],
+      "dobra": 2,
+      "dlaczego": "ν wygląda jak v, ale to „n”: ἐν, ἦν."
+    },
+    {
+      "typ": "pytanie",
+      "id": "p2",
+      "rodzaj": "wybor",
+      "greka": "η",
+      "pytanie": "Jak czytasz η?",
+      "opcje": [
+        "n",
+        "h",
+        "długie „e”"
+      ],
+      "dobra": 3,
+      "dlaczego": "η wygląda jak n, ale to długie „e”: ζωή."
+    },
+    {
+      "typ": "pytanie",
+      "id": "p3",
+      "rodzaj": "wybor",
+      "greka": "ω",
+      "pytanie": "Jak czytasz ω?",
+      "opcje": [
+        "w",
+        "długie „o”",
+        "u"
+      ],
+      "dobra": 2,
+      "dlaczego": "ω wygląda jak w, ale to długie „o”: φῶς."
+    },
+    {
+      "typ": "pytanie",
+      "id": "p4",
+      "rodzaj": "wybor",
+      "greka": "ρ",
+      "pytanie": "Jak czytasz ρ?",
+      "opcje": [
+        "p",
+        "r",
+        "b"
+      ],
+      "dobra": 2,
+      "dlaczego": "ρ wygląda jak p, ale to „r”: πατήρ."
+    },
+    {
+      "typ": "pytanie",
+      "id": "p5",
+      "rodzaj": "przypomnij",
+      "slowo": "kyrios",
+      "greka": "κύριος",
+      "pytanie": "Przeczytaj i przetłumacz.",
+      "odpowiedz": "KÜ-ri-os: Pan",
+      "dlaczego": "Rdzeń: władza."
+    },
+    {
+      "typ": "pytanie",
+      "id": "p6",
+      "rodzaj": "przypomnij",
+      "slowo": "zoe",
+      "greka": "ζωή",
+      "pytanie": "Przeczytaj i przetłumacz.",
+      "odpowiedz": "dzō-Ē: życie",
+      "dlaczego": "Jak imię Zoe."
+    },
+    {
+      "typ": "pytanie",
+      "id": "p7",
+      "rodzaj": "przypomnij",
+      "slowo": "basileus",
+      "greka": "βασιλεύς",
+      "pytanie": "Przeczytaj i przetłumacz.",
+      "odpowiedz": "ba-si-LEUS: król",
+      "dlaczego": "Jak „bazylika”."
+    },
+    {
+      "typ": "pytanie",
+      "id": "p8",
+      "rodzaj": "przypomnij",
+      "slowo": "christos",
+      "greka": "Χριστός",
+      "pytanie": "Przeczytaj i przetłumacz.",
+      "odpowiedz": "chri-STOS: namaszczony, Chrystus",
+      "dlaczego": "Od „namaszczam”."
+    },
+    {
+      "typ": "pytanie",
+      "id": "p9",
+      "rodzaj": "przypomnij",
+      "slowo": "eucharisteo",
+      "pytanie": "Powiedz po grecku „dziękuję”.",
+      "odpowiedz": "εὐχαριστῶ",
+      "dlaczego": "εὐ i χάρις: dobrze i łaska."
+    },
+    {
+      "typ": "pytanie",
+      "id": "p10",
+      "rodzaj": "wybor",
+      "slowo": "charis",
+      "pytanie": "Które słowo znaczy „łaska”?",
+      "opcje": [
+        "χάρις",
+        "ἀρχή",
+        "φῶς"
+      ],
+      "dobra": 1,
+      "dlaczego": "χάρις, stąd charyzmat. ἀρχή to początek, φῶς to światło."
+    },
+    {
+      "typ": "werset",
+      "tekst": "Cały pierwszy werset Jana. Czytaj na głos, powoli. Nie szukaj jeszcze znaczenia.",
+      "nowe": []
+    },
+    {
+      "typ": "pytanie",
+      "id": "p11",
+      "rodzaj": "przypomnij",
+      "slowo": "arche",
+      "greka": "Ἐν ἀρχῇ ἦν ὁ λόγος",
+      "pytanie": "Pierwsza część. Co znaczy?",
+      "odpowiedz": "Na początku było Słowo",
+      "dlaczego": "ἐν ἀρχῇ: na początku."
+    },
+    {
+      "typ": "pytanie",
+      "id": "p12",
+      "rodzaj": "przypomnij",
+      "slowo": "theos",
+      "greka": "καὶ ὁ λόγος ἦν πρὸς τὸν θεόν",
+      "pytanie": "Druga część. Co znaczy?",
+      "odpowiedz": "a Słowo było u Boga",
+      "dlaczego": "πρὸς τὸν θεόν: u Boga."
+    },
+    {
+      "typ": "pytanie",
+      "id": "p13",
+      "rodzaj": "przypomnij",
+      "slowo": "theos",
+      "greka": "καὶ θεὸς ἦν ὁ λόγος",
+      "pytanie": "Trzecia część. Wszystkie słowa znasz. Co znaczy?",
+      "odpowiedz": "i Bogiem było Słowo",
+      "dlaczego": "θεός: Bóg. ἦν: było. ὁ λόγος: Słowo."
+    },
+    {
+      "typ": "tekst",
+      "rodzaj": "gramatyka",
+      "tytul": "Skąd wiadomo, o kim mowa",
+      "tekst": "Słowo po słowie jest tu: „i Bogiem było Słowo”. Szyk się nie liczy. Rodzajnik ὁ stoi przy λόγος i pokazuje, o kim mówi zdanie: o Słowie. O Nim Jan mówi, że jest Bogiem.",
+      "greka": "θεὸς ἦν ὁ λόγος"
+    },
+    {
+      "typ": "pytanie",
+      "id": "p14",
+      "rodzaj": "wybor",
+      "slowo": "logos",
+      "greka": "θεὸς ἦν ὁ λόγος",
+      "pytanie": "O kim mówi zdanie θεὸς ἦν ὁ λόγος?",
+      "opcje": [
+        "o Słowie",
+        "o początku",
+        "o ludziach"
+      ],
+      "dobra": 1,
+      "dlaczego": "Rodzajnik ὁ stoi przy λόγος. To o Słowie mówimy, że jest Bogiem."
+    },
+    {
+      "typ": "pytanie",
+      "id": "p15",
+      "rodzaj": "zaznacz",
+      "slowo": "theos",
+      "pytanie": "Dotknij słowa „Boga” (biernik).",
+      "dobre": [
+        12
+      ],
+      "dlaczego": "θεόν z końcówką -ν. θεὸς z -ς to mianownik."
+    },
+    {
+      "typ": "pytanie",
+      "id": "p16",
+      "rodzaj": "zaznacz",
+      "pytanie": "Dotknij dowolnego słowa „i”.",
+      "dobre": [
+        6,
+        13
+      ],
+      "dlaczego": "καί: i."
+    },
+    {
+      "typ": "tekst",
+      "rodzaj": "ciekawostka",
+      "tytul": "Alfa i Omega",
+      "tekst": "Pierwsza i ostatnia litera, którą znasz. W Apokalipsie Pan mówi: „Ja jestem Alfa i Omega”, a zaraz tłumaczy: ἡ ἀρχή, początek, i koniec.",
+      "greka": "τὸ ἄλφα καὶ τὸ ὦ",
+      "zrodlo": "Ap 21,6; 22,13; Zorell 1911, s. 31"
+    },
+    {
+      "typ": "pytanie",
+      "id": "p17",
+      "rodzaj": "przypomnij",
+      "slowo": "arche",
+      "pytanie": "Które znane ci słowo z J 1,1 objaśnia Alfę w Apokalipsie?",
+      "odpowiedz": "ἀρχή, początek",
+      "dlaczego": "Alfa to początek alfabetu."
+    },
+    {
+      "typ": "werset",
+      "tekst": "Jeszcze raz, cały werset, bez pomocy. Siedemnaście słów. Na samym początku znałeś z nich jedno.",
+      "nowe": []
+    }
+  ],
+  "spozaJana": [
+    {
+      "slowo": "ἄλφα",
+      "zrodlo": "Zorell 1911, s. 31"
+    },
+    {
+      "slowo": "ν",
+      "zrodlo": "alfabet grecki"
+    },
+    {
+      "slowo": "η",
+      "zrodlo": "alfabet grecki"
+    },
+    {
+      "slowo": "ω",
+      "zrodlo": "alfabet grecki"
+    },
+    {
+      "slowo": "ρ",
+      "zrodlo": "alfabet grecki"
+    }
+  ]
+}

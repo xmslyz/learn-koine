@@ -1,0 +1,34 @@
+{
+  "id": "theos",
+  "lemat": "θεός",
+  "naglowek": "ὁ θεός",
+  "wymowa": "ho the-OS",
+  "znaczenie": "Bóg",
+  "budowa": [
+    {
+      "czesc": "θε",
+      "opis": "rdzeń: Bóg"
+    },
+    {
+      "czesc": "ός",
+      "opis": "końcówka: podmiot"
+    }
+  ],
+  "pochodzenie": "pochodzenie niepewne",
+  "zrodlo": "Zorell 1911, s. 251",
+  "rodzina": [],
+  "potomkowie": [
+    {
+      "jezyk": "polski",
+      "slowo": "teologia"
+    },
+    {
+      "jezyk": "hiszpański",
+      "slowo": "teología"
+    }
+  ],
+  "miejsce": {
+    "r": 1,
+    "w": 1
+  }
+}

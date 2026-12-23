@@ -1,0 +1,39 @@
+{
+  "id": "logos",
+  "lemat": "λόγος",
+  "naglowek": "ὁ λόγος",
+  "wymowa": "ho LO-gos",
+  "znaczenie": "słowo",
+  "budowa": [
+    {
+      "czesc": "λογ",
+      "opis": "rdzeń: mówić"
+    },
+    {
+      "czesc": "ος",
+      "opis": "końcówka: ktoś lub coś w roli podmiotu"
+    }
+  ],
+  "pochodzenie": "Od czasownika λέγω: mówię. To, co powiedziane, a także rozum, który za tym stoi.",
+  "zrodlo": "Zorell 1911, s. 332",
+  "rodzina": [
+    {
+      "slowo": "λέγω",
+      "znaczenie": "mówię"
+    }
+  ],
+  "potomkowie": [
+    {
+      "jezyk": "polski",
+      "slowo": "logika"
+    },
+    {
+      "jezyk": "hiszpański",
+      "slowo": "lógica"
+    }
+  ],
+  "miejsce": {
+    "r": 1,
+    "w": 1
+  }
+}
