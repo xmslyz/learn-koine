@@ -1,0 +1,551 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		5BF85149B3EFB10BDA410A7A /* Postep.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E5545F5C9266B6262FEDE8A /* Postep.swift */; };
+		84059EC9AEA9F76DD82EBFEE /* Wyglad.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1B7244D291901AF8F61CCC6 /* Wyglad.swift */; };
+		9019407CC1DEAAF06D4E40F6 /* jan.json in Resources */ = {isa = PBXBuildFile; fileRef = F85B7212B444B3C8C9111DD3 /* jan.json */; };
+		903D11F6E293C5942EEDC2EB /* LekcjaView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7829E2870B3732B671744CA9 /* LekcjaView.swift */; };
+		90B276C6AF9EDC0C8C261955 /* LekcjaUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 627DAFDBE0A92F113C03B415 /* LekcjaUITests.swift */; };
+		91766714326A78DAC70D2EF5 /* Przebieg.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15AE07C2E31A4041512D570A /* Przebieg.swift */; };
+		AB665F42291228ABAF64A066 /* KoineApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A27F0DC98872D24D0D4B48D /* KoineApp.swift */; };
+		B5D34314D63D425D344DE059 /* DzisView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0222B0125A35D9D0C7018CAD /* DzisView.swift */; };
+		B7774452914DF53A6FDD3A09 /* lekcje.json in Resources */ = {isa = PBXBuildFile; fileRef = FB1E8076E1FED7E24F866977 /* lekcje.json */; };
+		E0CEE20492ACA0F6A9564936 /* Dane.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A507B9A8920F97375E5AFA4 /* Dane.swift */; };
+		EED9CE7F7CCFC855188E16A4 /* KoineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33FC30B794456AA4FB5D9CB3 /* KoineTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B649C63AFBB2E806AB1AFD65 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AD9A98FF0CD929596358A289 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F691954D607382161DEA778C;
+			remoteInfo = Koine;
+		};
+		F1757E23F1926852C42F3999 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AD9A98FF0CD929596358A289 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F691954D607382161DEA778C;
+			remoteInfo = Koine;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0222B0125A35D9D0C7018CAD /* DzisView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DzisView.swift; sourceTree = "<group>"; };
+		15AE07C2E31A4041512D570A /* Przebieg.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Przebieg.swift; sourceTree = "<group>"; };
+		33FC30B794456AA4FB5D9CB3 /* KoineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoineTests.swift; sourceTree = "<group>"; };
+		5A27F0DC98872D24D0D4B48D /* KoineApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoineApp.swift; sourceTree = "<group>"; };
+		627DAFDBE0A92F113C03B415 /* LekcjaUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LekcjaUITests.swift; sourceTree = "<group>"; };
+		6CE4D9FBE51D01F9CF83A3B2 /* Koine.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Koine.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7829E2870B3732B671744CA9 /* LekcjaView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LekcjaView.swift; sourceTree = "<group>"; };
+		8A507B9A8920F97375E5AFA4 /* Dane.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dane.swift; sourceTree = "<group>"; };
+		9E5545F5C9266B6262FEDE8A /* Postep.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Postep.swift; sourceTree = "<group>"; };
+		9E8909A3EE2B58E9E9EDE179 /* KoineTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = KoineTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D1B7244D291901AF8F61CCC6 /* Wyglad.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Wyglad.swift; sourceTree = "<group>"; };
+		E7AF44E0974815973C5690C1 /* KoineUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = KoineUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F85B7212B444B3C8C9111DD3 /* jan.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = jan.json; sourceTree = "<group>"; };
+		FB1E8076E1FED7E24F866977 /* lekcje.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = lekcje.json; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		2F7CF3CF30F4B10FCDBA4896 = {
+			isa = PBXGroup;
+			children = (
+				A7DC3F9B0FDAC0AD08CE9F62 /* Dane */,
+				45FD1DCF667D3E5E1AB6AF59 /* Koine */,
+				41ACACF5127EEDA5ADE9A2D0 /* KoineTests */,
+				F93A05CB3C635A5316F6FCC7 /* KoineUITests */,
+				B6477B0D1686D480BC0BEBFA /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		41ACACF5127EEDA5ADE9A2D0 /* KoineTests */ = {
+			isa = PBXGroup;
+			children = (
+				33FC30B794456AA4FB5D9CB3 /* KoineTests.swift */,
+			);
+			path = KoineTests;
+			sourceTree = "<group>";
+		};
+		45FD1DCF667D3E5E1AB6AF59 /* Koine */ = {
+			isa = PBXGroup;
+			children = (
+				8A507B9A8920F97375E5AFA4 /* Dane.swift */,
+				0222B0125A35D9D0C7018CAD /* DzisView.swift */,
+				5A27F0DC98872D24D0D4B48D /* KoineApp.swift */,
+				7829E2870B3732B671744CA9 /* LekcjaView.swift */,
+				9E5545F5C9266B6262FEDE8A /* Postep.swift */,
+				15AE07C2E31A4041512D570A /* Przebieg.swift */,
+				D1B7244D291901AF8F61CCC6 /* Wyglad.swift */,
+			);
+			path = Koine;
+			sourceTree = "<group>";
+		};
+		A7DC3F9B0FDAC0AD08CE9F62 /* Dane */ = {
+			isa = PBXGroup;
+			children = (
+				F85B7212B444B3C8C9111DD3 /* jan.json */,
+				FB1E8076E1FED7E24F866977 /* lekcje.json */,
+			);
+			path = Dane;
+			sourceTree = "<group>";
+		};
+		B6477B0D1686D480BC0BEBFA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6CE4D9FBE51D01F9CF83A3B2 /* Koine.app */,
+				9E8909A3EE2B58E9E9EDE179 /* KoineTests.xctest */,
+				E7AF44E0974815973C5690C1 /* KoineUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F93A05CB3C635A5316F6FCC7 /* KoineUITests */ = {
+			isa = PBXGroup;
+			children = (
+				627DAFDBE0A92F113C03B415 /* LekcjaUITests.swift */,
+			);
+			path = KoineUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D3D223FB15DFC2C265DC86EC /* KoineUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 59DE350A199D864D9D23998F /* Build configuration list for PBXNativeTarget "KoineUITests" */;
+			buildPhases = (
+				EF404801BAE9C7471C827538 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4F339A01B8D4E111A9FBBEBF /* PBXTargetDependency */,
+			);
+			name = KoineUITests;
+			packageProductDependencies = (
+			);
+			productName = KoineUITests;
+			productReference = E7AF44E0974815973C5690C1 /* KoineUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		E8CD0E108FEC56B555F7606E /* KoineTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F40CB767B4AF997704606A81 /* Build configuration list for PBXNativeTarget "KoineTests" */;
+			buildPhases = (
+				8AE78258EE0691479AE8AABA /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1EB266D7E4BF91C85FE4D382 /* PBXTargetDependency */,
+			);
+			name = KoineTests;
+			packageProductDependencies = (
+			);
+			productName = KoineTests;
+			productReference = 9E8909A3EE2B58E9E9EDE179 /* KoineTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F691954D607382161DEA778C /* Koine */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 140A6A536E7D7998F02F29DA /* Build configuration list for PBXNativeTarget "Koine" */;
+			buildPhases = (
+				11E2D7ECB1A97334ADA9E42A /* Sources */,
+				85C96E55AF23E86C9DF8F7C8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Koine;
+			packageProductDependencies = (
+			);
+			productName = Koine;
+			productReference = 6CE4D9FBE51D01F9CF83A3B2 /* Koine.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AD9A98FF0CD929596358A289 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					D3D223FB15DFC2C265DC86EC = {
+						DevelopmentTeam = NN2MHB279R;
+						TestTargetID = F691954D607382161DEA778C;
+					};
+					E8CD0E108FEC56B555F7606E = {
+						DevelopmentTeam = NN2MHB279R;
+					};
+					F691954D607382161DEA778C = {
+						DevelopmentTeam = NN2MHB279R;
+					};
+				};
+			};
+			buildConfigurationList = E0940248F75711C4D2C23B6A /* Build configuration list for PBXProject "Koine" */;
+			developmentRegion = pl;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				pl,
+			);
+			mainGroup = 2F7CF3CF30F4B10FCDBA4896;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B6477B0D1686D480BC0BEBFA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F691954D607382161DEA778C /* Koine */,
+				E8CD0E108FEC56B555F7606E /* KoineTests */,
+				D3D223FB15DFC2C265DC86EC /* KoineUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		85C96E55AF23E86C9DF8F7C8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9019407CC1DEAAF06D4E40F6 /* jan.json in Resources */,
+				B7774452914DF53A6FDD3A09 /* lekcje.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		11E2D7ECB1A97334ADA9E42A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E0CEE20492ACA0F6A9564936 /* Dane.swift in Sources */,
+				B5D34314D63D425D344DE059 /* DzisView.swift in Sources */,
+				AB665F42291228ABAF64A066 /* KoineApp.swift in Sources */,
+				903D11F6E293C5942EEDC2EB /* LekcjaView.swift in Sources */,
+				5BF85149B3EFB10BDA410A7A /* Postep.swift in Sources */,
+				91766714326A78DAC70D2EF5 /* Przebieg.swift in Sources */,
+				84059EC9AEA9F76DD82EBFEE /* Wyglad.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8AE78258EE0691479AE8AABA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EED9CE7F7CCFC855188E16A4 /* KoineTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EF404801BAE9C7471C827538 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				90B276C6AF9EDC0C8C261955 /* LekcjaUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1EB266D7E4BF91C85FE4D382 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F691954D607382161DEA778C /* Koine */;
+			targetProxy = F1757E23F1926852C42F3999 /* PBXContainerItemProxy */;
+		};
+		4F339A01B8D4E111A9FBBEBF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F691954D607382161DEA778C /* Koine */;
+			targetProxy = B649C63AFBB2E806AB1AFD65 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1E026283343B207B616486DD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Koine;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.xmslyz.koine;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		37367B0855AA0287C59A945F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.xmslyz.koine.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Koine.app/Koine";
+			};
+			name = Debug;
+		};
+		4F541ED64A0D0DB7867ED591 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.xmslyz.koine.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Koine;
+			};
+			name = Debug;
+		};
+		50620CF0FC406A7693E79C4C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Koine;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.xmslyz.koine;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		620E10A5CF38B4DB32AD6B48 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = NN2MHB279R;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 0.1;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		63666532BD5C879C1EB808B5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = NN2MHB279R;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 0.1;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		9DE9714FCF8F4304F7416791 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.xmslyz.koine.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Koine.app/Koine";
+			};
+			name = Release;
+		};
+		B253C1F3E411FFBB449BDB90 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.xmslyz.koine.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Koine;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		140A6A536E7D7998F02F29DA /* Build configuration list for PBXNativeTarget "Koine" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1E026283343B207B616486DD /* Debug */,
+				50620CF0FC406A7693E79C4C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		59DE350A199D864D9D23998F /* Build configuration list for PBXNativeTarget "KoineUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4F541ED64A0D0DB7867ED591 /* Debug */,
+				B253C1F3E411FFBB449BDB90 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E0940248F75711C4D2C23B6A /* Build configuration list for PBXProject "Koine" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				620E10A5CF38B4DB32AD6B48 /* Debug */,
+				63666532BD5C879C1EB808B5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F40CB767B4AF997704606A81 /* Build configuration list for PBXNativeTarget "KoineTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				37367B0855AA0287C59A945F /* Debug */,
+				9DE9714FCF8F4304F7416791 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AD9A98FF0CD929596358A289 /* Project object */;
+}
