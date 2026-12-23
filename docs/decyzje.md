@@ -4,3 +4,4 @@
 - **2026-12-23 · Kopia postępu:** po każdej sesji commit i `git push` na GitHub, żeby nic nie przepadło.
 - **2026-12-23 · Wygląd:** szkic trzech ekranów (Dziś, Czytaj, Postęp) przyjęty, styl lekcji „dobry i na początek, i na środek”. Szkic: https://claude.ai/artifact/DWWAVjWwGf7CFjKQn4EWMv
 - **2026-12-23 · Instalacja:** Swift/SwiftUI; na początku aplikacja z Xcode prosto na telefon, TestFlight później.
+- **2026-12-23 · Nauka tylko przez aplikację:** z nauczycielem uczeń nie rozmawia już w terminalu. Lekcje muszą czekać w aplikacji, a pytania i postęp ucznia mają trafiać z aplikacji do nauczyciela.
