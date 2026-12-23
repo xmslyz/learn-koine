@@ -1,0 +1,111 @@
+{
+ "wersja": 1,
+ "lekcje": [
+  {
+   "id": "000-przyklad",
+   "zapowiedz": "Dziś poznasz słowo, z którego jest „monarchia”.",
+   "werset": {
+    "r": 1,
+    "w": 1,
+    "od": 1,
+    "do": 5
+   },
+   "kroki": [
+    {
+     "typ": "werset",
+     "tekst": "Pierwsze zdanie Ewangelii Jana. Nowe słowo jest podkreślone.",
+     "nowe": [
+      2
+     ]
+    },
+    {
+     "typ": "slowo",
+     "slowo": "arche"
+    },
+    {
+     "typ": "pytanie",
+     "id": "p1",
+     "rodzaj": "przypomnij",
+     "slowo": "arche",
+     "greka": "Ἐν ἀρχῇ",
+     "pytanie": "Co znaczą te dwa słowa?",
+     "odpowiedz": "Na początku",
+     "dlaczego": "ἀρχή to początek, a ἐν znaczy „w” albo „na”."
+    },
+    {
+     "typ": "pytanie",
+     "id": "p2",
+     "rodzaj": "zaznacz",
+     "slowo": "arche",
+     "pytanie": "Dotknij słowa, z którego jest „monarchia”.",
+     "dobre": [
+      2
+     ],
+     "dlaczego": "Szukaj rdzenia ἀρχ."
+    },
+    {
+     "typ": "pytanie",
+     "id": "p3",
+     "rodzaj": "wybor",
+     "slowo": "arche",
+     "greka": "ἀρχή",
+     "pytanie": "Które polskie słowo ma ten sam rdzeń?",
+     "opcje": [
+      "archeologia",
+      "arka",
+      "harfa"
+     ],
+     "dobra": 1,
+     "dlaczego": "Archeologia zajmuje się tym, co było na początku: ἀρχ."
+    },
+    {
+     "typ": "werset",
+     "tekst": "Jeszcze raz, bez pomocy.",
+     "nowe": []
+    }
+   ]
+  }
+ ],
+ "slowa": [
+  {
+   "id": "arche",
+   "lemat": "ἀρχή",
+   "naglowek": "ἡ ἀρχή",
+   "wymowa": "he arche",
+   "znaczenie": "początek",
+   "budowa": [
+    {
+     "czesc": "ἀρχ",
+     "opis": "rdzeń: być pierwszym"
+    },
+    {
+     "czesc": "ή",
+     "opis": "końcówka rzeczownika"
+    }
+   ],
+   "pochodzenie": "Od czasownika ἄρχω: być pierwszym, rządzić; zaczynać.",
+   "spozaJana": [
+    {
+     "slowo": "ἄρχω",
+     "zrodlo": "Zorell 1911, s. 76"
+    }
+   ],
+   "zrodlo": "Zorell 1911, s. 76",
+   "rodzina": [],
+   "potomkowie": [
+    {
+     "jezyk": "polski",
+     "slowo": "archeologia, monarchia"
+    },
+    {
+     "jezyk": "hiszpański",
+     "slowo": "monarquía"
+    }
+   ],
+   "miejsce": {
+    "r": 1,
+    "w": 1
+   }
+  }
+ ]
+}
