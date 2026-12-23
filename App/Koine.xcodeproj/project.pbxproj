@@ -7,7 +7,10 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		02383271CF0752BB6CCDA354 /* ZapytajUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCBD7D4084CD4B4983EC4F42 /* ZapytajUITests.swift */; };
+		1042AB51CF7A82B4E91540EF /* ZapytajView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73242DCA1A168293C36F1066 /* ZapytajView.swift */; };
 		5BF85149B3EFB10BDA410A7A /* Postep.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E5545F5C9266B6262FEDE8A /* Postep.swift */; };
+		80486DC75D91917B1104C4B9 /* Nauczyciel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F5347143CC489F6DAB78860 /* Nauczyciel.swift */; };
 		84059EC9AEA9F76DD82EBFEE /* Wyglad.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1B7244D291901AF8F61CCC6 /* Wyglad.swift */; };
 		9019407CC1DEAAF06D4E40F6 /* jan.json in Resources */ = {isa = PBXBuildFile; fileRef = F85B7212B444B3C8C9111DD3 /* jan.json */; };
 		903D11F6E293C5942EEDC2EB /* LekcjaView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7829E2870B3732B671744CA9 /* LekcjaView.swift */; };
@@ -16,6 +19,7 @@
 		AB665F42291228ABAF64A066 /* KoineApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A27F0DC98872D24D0D4B48D /* KoineApp.swift */; };
 		B5D34314D63D425D344DE059 /* DzisView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0222B0125A35D9D0C7018CAD /* DzisView.swift */; };
 		B7774452914DF53A6FDD3A09 /* lekcje.json in Resources */ = {isa = PBXBuildFile; fileRef = FB1E8076E1FED7E24F866977 /* lekcje.json */; };
+		C382631B47705C1C4F3270E7 /* ClaudeForFoundationModels in Frameworks */ = {isa = PBXBuildFile; productRef = 716EC0E4E3881A57C924333A /* ClaudeForFoundationModels */; };
 		E0CEE20492ACA0F6A9564936 /* Dane.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A507B9A8920F97375E5AFA4 /* Dane.swift */; };
 		EED9CE7F7CCFC855188E16A4 /* KoineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33FC30B794456AA4FB5D9CB3 /* KoineTests.swift */; };
 /* End PBXBuildFile section */
@@ -44,15 +48,30 @@
 		5A27F0DC98872D24D0D4B48D /* KoineApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoineApp.swift; sourceTree = "<group>"; };
 		627DAFDBE0A92F113C03B415 /* LekcjaUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LekcjaUITests.swift; sourceTree = "<group>"; };
 		6CE4D9FBE51D01F9CF83A3B2 /* Koine.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Koine.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		73242DCA1A168293C36F1066 /* ZapytajView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZapytajView.swift; sourceTree = "<group>"; };
 		7829E2870B3732B671744CA9 /* LekcjaView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LekcjaView.swift; sourceTree = "<group>"; };
 		8A507B9A8920F97375E5AFA4 /* Dane.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dane.swift; sourceTree = "<group>"; };
+		8F5347143CC489F6DAB78860 /* Nauczyciel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Nauczyciel.swift; sourceTree = "<group>"; };
 		9E5545F5C9266B6262FEDE8A /* Postep.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Postep.swift; sourceTree = "<group>"; };
 		9E8909A3EE2B58E9E9EDE179 /* KoineTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = KoineTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		CE10E5AE42B3E4746AEB1378 /* Koine.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Koine.entitlements; sourceTree = "<group>"; };
 		D1B7244D291901AF8F61CCC6 /* Wyglad.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Wyglad.swift; sourceTree = "<group>"; };
 		E7AF44E0974815973C5690C1 /* KoineUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = KoineUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		F85B7212B444B3C8C9111DD3 /* jan.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = jan.json; sourceTree = "<group>"; };
 		FB1E8076E1FED7E24F866977 /* lekcje.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = lekcje.json; sourceTree = "<group>"; };
+		FCBD7D4084CD4B4983EC4F42 /* ZapytajUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZapytajUITests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CF7F8211B5039B91D93204E3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C382631B47705C1C4F3270E7 /* ClaudeForFoundationModels in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		2F7CF3CF30F4B10FCDBA4896 = {
@@ -79,11 +98,14 @@
 			children = (
 				8A507B9A8920F97375E5AFA4 /* Dane.swift */,
 				0222B0125A35D9D0C7018CAD /* DzisView.swift */,
+				CE10E5AE42B3E4746AEB1378 /* Koine.entitlements */,
 				5A27F0DC98872D24D0D4B48D /* KoineApp.swift */,
 				7829E2870B3732B671744CA9 /* LekcjaView.swift */,
+				8F5347143CC489F6DAB78860 /* Nauczyciel.swift */,
 				9E5545F5C9266B6262FEDE8A /* Postep.swift */,
 				15AE07C2E31A4041512D570A /* Przebieg.swift */,
 				D1B7244D291901AF8F61CCC6 /* Wyglad.swift */,
+				73242DCA1A168293C36F1066 /* ZapytajView.swift */,
 			);
 			path = Koine;
 			sourceTree = "<group>";
@@ -111,6 +133,7 @@
 			isa = PBXGroup;
 			children = (
 				627DAFDBE0A92F113C03B415 /* LekcjaUITests.swift */,
+				FCBD7D4084CD4B4983EC4F42 /* ZapytajUITests.swift */,
 			);
 			path = KoineUITests;
 			sourceTree = "<group>";
@@ -160,6 +183,7 @@
 			buildPhases = (
 				11E2D7ECB1A97334ADA9E42A /* Sources */,
 				85C96E55AF23E86C9DF8F7C8 /* Resources */,
+				CF7F8211B5039B91D93204E3 /* Frameworks */,
 			);
 			buildRules = (
 			);
@@ -167,6 +191,7 @@
 			);
 			name = Koine;
 			packageProductDependencies = (
+				716EC0E4E3881A57C924333A /* ClaudeForFoundationModels */,
 			);
 			productName = Koine;
 			productReference = 6CE4D9FBE51D01F9CF83A3B2 /* Koine.app */;
@@ -202,6 +227,9 @@
 			);
 			mainGroup = 2F7CF3CF30F4B10FCDBA4896;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				126DE9C9F6B126CA70C0A341 /* XCRemoteSwiftPackageReference "ClaudeForFoundationModels" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = B6477B0D1686D480BC0BEBFA /* Products */;
 			projectDirPath = "";
@@ -235,9 +263,11 @@
 				B5D34314D63D425D344DE059 /* DzisView.swift in Sources */,
 				AB665F42291228ABAF64A066 /* KoineApp.swift in Sources */,
 				903D11F6E293C5942EEDC2EB /* LekcjaView.swift in Sources */,
+				80486DC75D91917B1104C4B9 /* Nauczyciel.swift in Sources */,
 				5BF85149B3EFB10BDA410A7A /* Postep.swift in Sources */,
 				91766714326A78DAC70D2EF5 /* Przebieg.swift in Sources */,
 				84059EC9AEA9F76DD82EBFEE /* Wyglad.swift in Sources */,
+				1042AB51CF7A82B4E91540EF /* ZapytajView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -254,6 +284,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				90B276C6AF9EDC0C8C261955 /* LekcjaUITests.swift in Sources */,
+				02383271CF0752BB6CCDA354 /* ZapytajUITests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -277,6 +308,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				CODE_SIGN_ENTITLEMENTS = Koine/Koine.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = Koine;
@@ -331,6 +363,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				CODE_SIGN_ENTITLEMENTS = Koine/Koine.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = Koine;
@@ -400,7 +433,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
 				MARKETING_VERSION = 0.1;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
@@ -460,7 +493,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
 				MARKETING_VERSION = 0.1;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
@@ -546,6 +579,25 @@
 			defaultConfigurationName = Debug;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		126DE9C9F6B126CA70C0A341 /* XCRemoteSwiftPackageReference "ClaudeForFoundationModels" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/anthropics/ClaudeForFoundationModels.git";
+			requirement = {
+				kind = exactVersion;
+				version = 0.2.4;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		716EC0E4E3881A57C924333A /* ClaudeForFoundationModels */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 126DE9C9F6B126CA70C0A341 /* XCRemoteSwiftPackageReference "ClaudeForFoundationModels" */;
+			productName = ClaudeForFoundationModels;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = AD9A98FF0CD929596358A289 /* Project object */;
 }

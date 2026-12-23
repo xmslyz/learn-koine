@@ -58,5 +58,19 @@ import Testing
         let p = try Magazyn.odczytaj(Data(json.utf8))
         #expect(p.ukonczone.first?.lekcja == "000-przyklad")
         #expect(p.odpowiedzi.first?.slowo == "arche")
+        #expect(p.pytania == nil)
+    }
+
+    @Test func pytanieDoNauczycielaZostajeWPostepie() throws {
+        let k = try katalog()
+        Magazyn(katalog: k).zapiszPytanie(lekcja: "a", pytanie: "Co to?", odpowiedz: "To.")
+        #expect(Magazyn(katalog: k).postep.pytania?.first?.pytanie == "Co to?")
+    }
+
+    @Test func nauczycielDostajeFormyZDanych() throws {
+        let d = try Dane(), l = d.lekcje[0]
+        let opis = Kontekst.instrukcje(dane: d, postep: Postep(), lekcja: l)
+        for (_, s) in d.slowa(l.werset) { #expect(opis.contains("\(s.t): \(s.lemat), \(s.morf)")) }
+        #expect(Kontekst.krok(l.kroki.first { $0.typ == .pytanie }).contains("nie zdradzaj"))
     }
 }

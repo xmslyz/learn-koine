@@ -1,8 +1,12 @@
 name: Koine
 options:
   bundleIdPrefix: com.xmslyz
-  deploymentTarget: {iOS: "18.4"}
+  deploymentTarget: {iOS: "27.0"}
   developmentLanguage: pl
+packages:
+  ClaudeForFoundationModels:
+    url: https://github.com/anthropics/ClaudeForFoundationModels.git
+    exactVersion: 0.2.4
 settings:
   base:
     DEVELOPMENT_TEAM: NN2MHB279R
@@ -17,6 +21,12 @@ targets:
       - Koine
       - path: Dane
         buildPhase: resources
+    dependencies:
+      - package: ClaudeForFoundationModels
+    entitlements:
+      path: Koine/Koine.entitlements
+      properties:
+        com.apple.developer.devicecheck.appattest-environment: development
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.xmslyz.koine

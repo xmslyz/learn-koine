@@ -4,3 +4,4 @@
 - **Potem:** `python3 narzedzia/zloz_lekcje.py` sprawdza lekcje i wkłada je do aplikacji.
 - **Dlaczego:** uczeń chce uczyć się poza terminalem już teraz.
 - **Zrobione 2026-12-23:** lekcje 001–007 i 13 kart. Braki formatu: `uwagi/2026-12-23_braki-formatu-lekcji.md`.
+- **Zrobione 2026-12-23:** lekcje 001–007 są w aplikacji.

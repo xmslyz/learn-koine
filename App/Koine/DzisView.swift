@@ -4,6 +4,7 @@ struct DzisView: View {
     let dane: Dane
     let magazyn: Magazyn
     @State private var otwarta: Lekcja?
+    @State private var pytam: Nauczyciel?
 
     var body: some View {
         NavigationStack {
@@ -31,6 +32,10 @@ struct DzisView: View {
             }
             .background(Color(.systemGroupedBackground))
             .navigationTitle("Dziś")
+            .toolbar {
+                Button("Zapytaj") { pytam = Nauczyciel(dane: dane, magazyn: magazyn, lekcja: nil) }
+            }
+            .sheet(item: $pytam) { ZapytajView(nauczyciel: $0, krok: nil) }
         }
         .fullScreenCover(item: $otwarta) { LekcjaView(lekcja: $0, dane: dane, magazyn: magazyn) }
     }

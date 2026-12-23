@@ -25,7 +25,7 @@ Propozycja `aplikacja` z 2026-12-23. `nauczyciel` zgłasza poprawki przez `uwagi
 | `pytanie` | niżej |
 
 ## Pytania
-Każde ma `id` (niepowtarzalne w lekcji), `rodzaj`, `pytanie`, `dlaczego` (pokazywane po błędzie), opcjonalnie `greka` i `slowo` (id karty, do powtórek).
+Każde ma `id` (niepowtarzalne w lekcji), `rodzaj`, `pytanie`, `dlaczego` (pokazywane po błędzie, a przy `przypomnij` razem z odpowiedzią), opcjonalnie `greka` i `slowo` (id karty, do powtórek).
 Po błędzie pytanie wraca na końcu tej samej lekcji.
 
 | `rodzaj` | Pola |

@@ -6,6 +6,7 @@ struct Slowo: Decodable {
     let t: String
     let po: String
     let lemat: String
+    let morf: String
 }
 
 struct Werset: Decodable {

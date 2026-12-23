@@ -1,28 +1,27 @@
 import XCTest
 
-/// Przechodzi przykładową lekcję od „Zacznij” do końca, z jednym błędem po drodze, i zapisuje zrzuty.
+/// Przechodzi pierwszą lekcję od „Zacznij” do końca, jakakolwiek jest, i zapisuje zrzut każdego nowego ekranu.
 final class LekcjaUITests: XCTestCase {
-    @MainActor func testCalaLekcja() throws {
+    @MainActor func testCalaLekcja() {
         continueAfterFailure = false
-        let app = XCUIApplication()
-        app.launch()
-        try XCTSkipUnless(app.staticTexts["Dziś poznasz słowo, z którego jest „monarchia”."].waitForExistence(timeout: 10), "To nie jest lekcja przykładowa")
-        func zrzut(_ n: String) {
-            let a = XCTAttachment(screenshot: app.screenshot()); a.name = n; a.lifetime = .keepAlways; add(a)
+        let app = XCUIApplication(); app.launchArguments = ["-czystyPostep"]; app.launch()
+        var nr = 0
+        func zrzut() {
+            nr += 1
+            let a = XCTAttachment(screenshot: app.screenshot()); a.name = String(format: "k%02d", nr); a.lifetime = .keepAlways; add(a)
         }
-        func dotknij(_ n: String) {
-            let b = app.buttons[n].firstMatch
-            XCTAssertTrue(b.waitForExistence(timeout: 5), n); b.tap()
+        XCTAssertTrue(app.buttons["Zacznij"].waitForExistence(timeout: 10)); zrzut(); app.buttons["Zacznij"].tap()
+        XCTAssertTrue(app.buttons["Zamknij"].waitForExistence(timeout: 5))
+        for proba in 0..<150 {
+            if app.staticTexts["Lekcja skończona"].exists { break }
+            if app.buttons["Dalej"].exists { zrzut(); app.buttons["Dalej"].tap(); continue }
+            if app.buttons["Pokaż odpowiedź"].exists { app.buttons["Pokaż odpowiedź"].tap(); continue }
+            if app.buttons["Pamiętałem"].exists { zrzut(); app.buttons["Pamiętałem"].tap(); continue }
+            // Zły wybór wraca na końcu lekcji, więc za każdym razem próbujemy innej odpowiedzi.
+            let opcje = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH 'opcja-' OR identifier BEGINSWITH 'slowo-'")).allElementsBoundByIndex
+            if !opcje.isEmpty { opcje[proba % opcje.count].tap() }
         }
-        zrzut("1-dzis"); dotknij("Zacznij")
-        XCTAssertTrue(app.buttons["Dalej"].waitForExistence(timeout: 5)); zrzut("2-werset"); dotknij("Dalej")
-        XCTAssertTrue(app.staticTexts["ἡ ἀρχή"].waitForExistence(timeout: 5)); zrzut("3-slowo"); dotknij("Dalej")
-        dotknij("Pokaż odpowiedź"); XCTAssertTrue(app.buttons["Pamiętałem"].waitForExistence(timeout: 5)); zrzut("4-przypomnij"); dotknij("Pamiętałem")
-        dotknij("ἀρχῇ"); zrzut("5-zaznacz"); dotknij("Dalej")
-        dotknij("arka"); XCTAssertTrue(app.staticTexts["Nie tym razem"].waitForExistence(timeout: 5)); zrzut("6-blad"); dotknij("Dalej")
-        dotknij("Dalej")
-        dotknij("archeologia"); XCTAssertTrue(app.staticTexts["Dobrze"].waitForExistence(timeout: 5)); dotknij("Dalej")
-        XCTAssertTrue(app.staticTexts["Lekcja skończona"].waitForExistence(timeout: 5)); dotknij("Gotowe")
-        XCTAssertTrue(app.staticTexts["Wszystko na dziś zrobione"].waitForExistence(timeout: 5)); zrzut("7-koniec")
+        XCTAssertTrue(app.staticTexts["Lekcja skończona"].exists); app.buttons["Gotowe"].tap()
+        XCTAssertTrue(app.buttons["Zacznij"].waitForExistence(timeout: 5) || app.buttons["Powtórz ostatnią"].exists); zrzut()
     }
 }

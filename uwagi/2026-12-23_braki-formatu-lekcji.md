@@ -13,3 +13,5 @@ Wyszło przy pisaniu lekcji 001–007. Formatu i kodu nie zmieniałem. Od najwa�
 7. **Karta wymaga pełnych danych także dla słówek** (καί, πρός, ὁ, ἦν). Nie zrobiłem im kart, więc nie wejdą do powtórek. Przydałaby się karta krótka.
 8. **Skrypt nie sprawdza greki** w `tekst`, `opcje`, `odpowiedz`, `dlaczego`. Sprawdziłem ją osobno, ale lepiej, żeby robił to skrypt.
 9. **Do obejrzenia na telefonie:** krok `litera` z dwuznakami (`ου`/`ΟΥ`, `ευ`/`ΕΥ`, `οι`/`ΟΙ`) przy 96 pt i większym tekście systemowym może się nie zmieścić.
+
+**2026-12-23, aplikacja:** punkt 1 zrobiony (`dlaczego` widać razem z odpowiedzią). Punkt 9: litery zmniejszają się, żeby się zmieścić; przy dużym tekście jeszcze nieobejrzane. Reszta otwarta.

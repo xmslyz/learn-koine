@@ -5,11 +5,14 @@ struct LekcjaView: View {
     let dane: Dane
     let magazyn: Magazyn
     @State private var przebieg: Przebieg
+    @State private var nauczyciel: Nauczyciel
+    @State private var pytam = false
     @Environment(\.dismiss) private var zamknij
 
     init(lekcja: Lekcja, dane: Dane, magazyn: Magazyn) {
         self.lekcja = lekcja; self.dane = dane; self.magazyn = magazyn
         _przebieg = State(initialValue: Przebieg(lekcja.kroki))
+        _nauczyciel = State(initialValue: Nauczyciel(dane: dane, magazyn: magazyn, lekcja: lekcja))
     }
 
     var body: some View {
@@ -18,6 +21,7 @@ struct LekcjaView: View {
                 Button("Zamknij", systemImage: "xmark") { zamknij() }
                     .labelStyle(.iconOnly).font(.title3).frame(width: 44, height: 44)
                 ProgressView(value: przebieg.ulamek).accessibilityLabel("Postęp lekcji")
+                Button("Zapytaj") { pytam = true }.frame(minHeight: 44)
             }
             .padding(.horizontal, 20)
             if let krok = przebieg.krok {
@@ -38,6 +42,7 @@ struct LekcjaView: View {
             }
         }
         .background(Color(.systemGroupedBackground))
+        .sheet(isPresented: $pytam) { ZapytajView(nauczyciel: nauczyciel, krok: przebieg.krok) }
     }
 }
 
@@ -67,6 +72,7 @@ struct KrokView: View {
         case .litera:
             Karta(wyrownanie: .center) {
                 HStack(spacing: 32) { Greka(krok.mala ?? "", 96); Greka(krok.duza ?? "", 96).foregroundStyle(.secondary) }
+                    .lineLimit(1).minimumScaleFactor(0.3)
                 Text(krok.nazwa ?? "").font(.title.bold())
                 Text(krok.dzwiek ?? "").font(.title3).multilineTextAlignment(.center)
             }
@@ -95,6 +101,7 @@ struct KrokView: View {
             Text(krok.pytanie ?? "").font(.title2.weight(.semibold)).multilineTextAlignment(.center)
             if odslonieta, krok.rodzaj == .przypomnij {
                 Text(krok.odpowiedz ?? "").font(.title.bold()).multilineTextAlignment(.center)
+                Text(krok.dlaczego ?? "").multilineTextAlignment(.center)
             }
         }
         if krok.rodzaj == .wybor {
@@ -109,7 +116,7 @@ struct KrokView: View {
                     .padding(.horizontal, 20).frame(minHeight: 56)
                     .background(Color(.secondarySystemGroupedBackground), in: .rect(cornerRadius: 16))
                 }
-                .buttonStyle(.plain).allowsHitTesting(!odslonieta)
+                .buttonStyle(.plain).allowsHitTesting(!odslonieta).accessibilityIdentifier("opcja-\(i + 1)")
             }
         }
         if odslonieta, let dobrze {

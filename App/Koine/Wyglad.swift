@@ -83,7 +83,7 @@ struct WersetView: View {
                     }
                     .padding(.vertical, 5)
                 if let dotkniecie {
-                    Button { dotkniecie(nr) } label: { napis }.buttonStyle(.plain)
+                    Button { dotkniecie(nr) } label: { napis }.buttonStyle(.plain).accessibilityIdentifier("slowo-\(nr)")
                 } else { napis }
             }
         }

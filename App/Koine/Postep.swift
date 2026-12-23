@@ -10,9 +10,16 @@ struct Postep: Codable, Equatable {
         var dobrze: Bool
         var data: Date
     }
+    struct Pytanie: Codable, Equatable {
+        var lekcja: String?
+        var pytanie: String, odpowiedz: String
+        var data: Date
+    }
     var wersja = 1
     var ukonczone: [Ukonczona] = []
     var odpowiedzi: [Odpowiedz] = []
+    /// Pytania do nauczyciela. Opcjonalne, bo pierwsze pliki ich nie miały.
+    var pytania: [Pytanie]?
 }
 
 @MainActor @Observable
@@ -48,6 +55,11 @@ final class Magazyn {
 
     func odpowiedz(lekcja: String, krok: Krok, dobrze: Bool) {
         postep.odpowiedzi.append(.init(lekcja: lekcja, pytanie: krok.id ?? "", slowo: krok.slowo, dobrze: dobrze, data: .now))
+        zapisz()
+    }
+
+    func zapiszPytanie(lekcja: String?, pytanie: String, odpowiedz: String) {
+        postep.pytania = (postep.pytania ?? []) + [.init(lekcja: lekcja, pytanie: pytanie, odpowiedz: odpowiedz, data: .now)]
         zapisz()
     }
 
